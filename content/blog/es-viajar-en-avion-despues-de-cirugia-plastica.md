@@ -1,8 +1,8 @@
 ---
 title: "Cuántos días esperar para volar, por cirugía"
 description: "Aumento de senos: volar a los 5–7 días (ASPS). Avianca: 10 días tras rinoplastia; 14 en lipo o abdominoplastia; 15 si se combinan."
-seoTitle: "¿Cuándo volar tras cirugía? 10–15 días | Dr. Fulvio Correa"
-seoDescription: "En Avianca el plazo es de 10–15 días: lipo o abdominoplastia 14, BBL combinado 15, rinoplastia 10. Aumento de senos: 5–7 días (ASPS). Agenda tu valoración."
+seoTitle: "Viajar en avión después de cirugía plástica: ¿cuántos días?"
+seoDescription: "La ASPS sugiere 5 a 7 días tras un aumento o reducción de senos; Avianca pide de 10 a 15 según la cirugía. La fecha final la da tu cirujano."
 slug: "viajar-en-avion-despues-de-cirugia-plastica"
 lang: "es"
 category: "Recovery"
