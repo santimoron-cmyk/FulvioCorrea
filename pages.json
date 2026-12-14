@@ -6936,7 +6936,7 @@
     "lang": "en",
     "noindex": false,
     "ads": false,
-    "updated": "2026-11-16",
+    "updated": "2026-12-14",
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -6946,7 +6946,7 @@
         "name": "Plastic Surgery in Colombia",
         "description": "Plastic surgery in Colombia: how to verify a surgeon and clinic, what a written quote should include, and how long to stay in Cartagena before flying home.",
         "inLanguage": "en",
-        "dateModified": "2026-11-16",
+        "dateModified": "2026-12-14",
         "lastReviewed": "2026-11-16",
         "reviewedBy": {
           "@type": "Physician",
@@ -6966,14 +6966,6 @@
         "@type": "FAQPage",
         "inLanguage": "en",
         "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Who is the best plastic surgeon in Colombia?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "There is no official ranking of the best plastic surgeon in Colombia. A claim of “the best” without a record anyone can check is marketing. The way to choose is to verify ReTHUS, SCCP membership, that the clinic is in REPS, have a consultation, and ask for a written quote. Dr. Fulvio Correa is a Miembro de Número of the SCCP, has been registered in ReTHUS since 2004, has more than 15 years of experience, has performed more than 3,000 procedures, and operates at CAPRI Clinic in Cartagena. Those facts can be checked. They are not a rank and they do not predict the result of a case."
-            }
-          },
           {
             "@type": "Question",
             "name": "Is plastic surgery in Colombia safe?",
@@ -7075,7 +7067,7 @@
     "lang": "es",
     "noindex": false,
     "ads": false,
-    "updated": "2026-11-16",
+    "updated": "2026-12-14",
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -7085,7 +7077,7 @@
         "name": "Cirugía plástica en Colombia",
         "description": "Cirugía plástica en Colombia: cómo verificar al cirujano y a la clínica, qué debe traer la cotización y cuántos días quedarse en Cartagena.",
         "inLanguage": "es",
-        "dateModified": "2026-11-16",
+        "dateModified": "2026-12-14",
         "lastReviewed": "2026-11-16",
         "reviewedBy": {
           "@type": "Physician",
@@ -7105,14 +7097,6 @@
         "@type": "FAQPage",
         "inLanguage": "es",
         "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Cuál es el mejor cirujano plástico de Colombia?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No hay un ranking oficial del mejor cirujano plástico de Colombia. Decir «el mejor» sin una prueba que se pueda revisar es mercadeo. La forma de elegir es verificar el ReTHUS, la membresía en la SCCP, que la clínica esté en el REPS, hacer una valoración y pedir la cotización por escrito. El Dr. Fulvio Correa es Miembro de Número de la SCCP, está inscrito en el ReTHUS desde 2004, tiene más de 15 años de experiencia, ha realizado más de 3.000 procedimientos y opera en la Clínica CAPRI, en Cartagena. Esos datos se pueden comprobar. No son un puesto en un ranking y no predicen el resultado de un caso."
-            }
-          },
           {
             "@type": "Question",
             "name": "¿Es segura la cirugía plástica en Colombia?",
@@ -7730,12 +7714,31 @@
     "lang": "en",
     "noindex": false,
     "ads": false,
-    "updated": "2026-10-21",
+    "updated": "2026-12-14",
     "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "@id": "https://fulviocorrea.com/best-plastic-surgeon-colombia/#webpage",
+        "url": "https://fulviocorrea.com/best-plastic-surgeon-colombia/",
+        "name": "Best plastic surgeon in Colombia: how to choose and verify",
+        "description": "Looking for the best plastic surgeon in Colombia or a top 10 list? Check ReTHUS, the SCCP directory and the clinic in REPS. Dr. Fulvio Correa’s records.",
+        "inLanguage": "en",
+        "dateModified": "2026-12-14",
+        "author": {
+          "@id": "https://fulviocorrea.com/#physician"
+        },
+        "reviewedBy": {
+          "@type": "Physician",
+          "@id": "https://fulviocorrea.com/#physician",
+          "name": "Dr. Fulvio Correa"
+        }
+      },
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "inLanguage": "en",
+        "dateModified": "2026-12-14",
         "mainEntity": [
           {
             "@type": "Question",
@@ -7743,6 +7746,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "There is no official ranking. A claim of “the best” without a record you can check is marketing. Verify ReTHUS, SCCP membership, and that the clinic’s surgical service is authorized in REPS. Then have a consultation and ask for a written quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are top 10 lists of plastic surgeons in Colombia reliable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no official government or SCCP ranking behind a list of that kind. Directories, agencies, or clinics usually publish them, and a place on the list may be paid or part of a referral network. Check every name in ReTHUS, in the SCCP directory, and confirm the clinic is in REPS."
             }
           },
           {
@@ -7806,12 +7817,31 @@
     "lang": "es",
     "noindex": false,
     "ads": false,
-    "updated": "2026-10-27",
+    "updated": "2026-12-14",
     "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "@id": "https://fulviocorrea.com/es/mejor-cirujano-plastico-colombia/#webpage",
+        "url": "https://fulviocorrea.com/es/mejor-cirujano-plastico-colombia/",
+        "name": "Mejor cirujano plástico de Colombia: cómo elegirlo y verificarlo",
+        "description": "¿Buscas al mejor cirujano plástico de Colombia? Consulta la lista de cirujanos certificados en el directorio de la SCCP, el ReTHUS y la clínica en el REPS.",
+        "inLanguage": "es",
+        "dateModified": "2026-12-14",
+        "author": {
+          "@id": "https://fulviocorrea.com/#physician"
+        },
+        "reviewedBy": {
+          "@type": "Physician",
+          "@id": "https://fulviocorrea.com/#physician",
+          "name": "Dr. Fulvio Correa"
+        }
+      },
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "inLanguage": "es",
+        "dateModified": "2026-12-14",
         "mainEntity": [
           {
             "@type": "Question",
@@ -7819,6 +7849,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No hay un ranking oficial. Decir «el mejor» sin un registro que se pueda revisar es mercadeo. Verifica el ReTHUS, la membresía en la SCCP y que el servicio quirúrgico de la clínica esté habilitado en el REPS. Después pide una valoración y una cotización por escrito."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Existe una lista oficial de cirujanos plásticos certificados en Colombia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La lista pública que se puede consultar es el directorio de la SCCP, Buscar cirujano, por nombre y por ciudad. El ReTHUS confirma que la especialidad está inscrita. No hay una lista oficial del gobierno que ordene a los cirujanos, y las de «los 10 mejores» publicadas por terceros se revisan nombre por nombre con esas mismas tres verificaciones."
             }
           },
           {
