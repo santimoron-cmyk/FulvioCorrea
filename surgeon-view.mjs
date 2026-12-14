@@ -1,7 +1,7 @@
 // How to verify a plastic surgeon in Colombia. Facts are limited to what the
 // site already publishes (practice.json, doctor biography, CAPRI, cost and
 // recovery pages, and the Google reviews copied on the cost page).
-import {esc} from './editorial.mjs';
+import {esc, read} from './editorial.mjs';
 import {credentialsView, membershipView} from './practice-view.mjs';
 import {googleReviewsHtml} from './cost-view.mjs';
 
@@ -22,9 +22,9 @@ function faqs(items) {
 
 const copy = {
   en: {
-    title: 'How to Choose a Surgeon in Colombia',
-    description: 'How to check a plastic surgeon in Colombia: SCCP directory, ReTHUS registration and a clinic in REPS. Dr. Fulvio Correa’s published credentials in Cartagena.',
-    h1: 'How to choose a plastic surgeon in Colombia',
+    title: 'Best Plastic Surgeon in Colombia: 3 Checks',
+    description: 'Looking for the best plastic surgeon in Colombia or a top 10 list? Check ReTHUS, the SCCP directory and the clinic in REPS. Dr. Fulvio Correa’s records.',
+    h1: 'Best plastic surgeon in Colombia: how to choose and verify',
     eyebrow: 'Cartagena, Colombia',
     lead: 'People searching for the best plastic surgeon in Colombia will not find an official ranking. “The best” without a record you can open is marketing. This page is the checklist: look up the surgeon, look up the clinic, then read what this practice has already published about Dr. Fulvio Correa.',
     checkTitle: 'Three checks you can do before you book',
@@ -34,6 +34,11 @@ const copy = {
       `<strong>The clinic, in REPS.</strong> Ask where the operation will take place and whether that facility is enrolled in REPS with the surgical service currently authorized (habilitado). The Ministry’s <a href="${repsManual}">REPS manual</a> describes that registry. A photograph of a lobby is not the check.`,
     ],
     checksNote: 'A consultation and a written quote come after those three. A social-media following is not a credential. Volume of surgery in a country is not a quality ranking.',
+    listsTitle: 'Top 5 and top 10 lists of plastic surgeons in Colombia',
+    listsHtml: [
+      '<p>There is no official government or SCCP ranking of plastic surgeons in Colombia. Lists of that kind are usually published by directories, agencies, or clinics.</p>',
+      `<p>Ask who made the list and whether a place on it is paid or part of a referral network. Run the same three checks on every name: ReTHUS, the <a href="${sccpDirectory}">SCCP directory</a>, and the clinic in REPS.</p>`,
+    ],
     doctorTitle: 'What is already published about Dr. Fulvio Correa',
     doctor: [
       'Dr. Fulvio Correa is a plastic surgeon in Cartagena de Indias, Colombia. His full name, as published by the practice, is Fulvio Alexander Correa Vitola. He has more than 15 years of experience in aesthetic and reconstructive plastic surgery and has performed more than 3,000 procedures. Those figures come from the official biography. They are not a ranking.',
@@ -54,6 +59,7 @@ const copy = {
     faqTitle: 'Questions about choosing a surgeon',
     faqs: [
       ['Who is the best plastic surgeon in Colombia?', 'There is no official ranking. A claim of “the best” without a record you can check is marketing. Verify ReTHUS, SCCP membership, and that the clinic’s surgical service is authorized in REPS. Then have a consultation and ask for a written quote.'],
+      ['Are top 10 lists of plastic surgeons in Colombia reliable?', 'There is no official government or SCCP ranking behind a list of that kind. Directories, agencies, or clinics usually publish them, and a place on the list may be paid or part of a referral network. Check every name in ReTHUS, in the SCCP directory, and confirm the clinic is in REPS.'],
       ['How do I verify a plastic surgeon in the SCCP?', 'Use the society’s own surgeon directory and, if a profile is claimed, open that profile. Dr. Fulvio Correa’s SCCP profile is public and lists him as Miembro de Número. Membership is something you can confirm. It does not promise a result.'],
       ['What is ReTHUS?', 'ReTHUS is the Colombian Ministry of Health registry of health professionals. Registration is how a person is authorized to practice. Dr. Correa has been registered since 2004, including a specialization in plastic, reconstructive and aesthetic surgery. The registry ID is not published here.'],
       ['Where does Dr. Fulvio Correa operate?', 'Surgery is at CAPRI Clinic in Cartagena. Consultations are at the office in CC Ramblas, Manzanillo del Mar. Confirm the address for each visit with the team. CAPRI’s phone is the clinic’s, not the office phone.'],
@@ -65,9 +71,9 @@ const copy = {
     closing: 'Open the SCCP profile and the ReTHUS lookup, read the CAPRI page so you know it is not the consultation office, and then ask the team about your own case. The longer guide to trips, cities and what changes a quote is the plastic surgery in Colombia page. This page does not replace it, and it does not rank surgeons.',
   },
   es: {
-    title: 'Elegir cirujano plástico en Colombia',
-    description: 'Cómo verificar un cirujano plástico en Colombia: directorio de la SCCP, ReTHUS y clínica en el REPS. Credenciales publicadas del Dr. Fulvio Correa en Cartagena.',
-    h1: 'Cómo elegir cirujano plástico en Colombia',
+    title: 'Mejor cirujano plástico de Colombia: cómo elegir',
+    description: '¿Buscas al mejor cirujano plástico de Colombia? Consulta la lista de cirujanos certificados en el directorio de la SCCP, el ReTHUS y la clínica en el REPS.',
+    h1: 'Mejor cirujano plástico de Colombia: cómo elegirlo y verificarlo',
     eyebrow: 'Cartagena, Colombia',
     lead: 'Quien busca al mejor cirujano plástico de Colombia no va a encontrar un ranking oficial. Decir «el mejor» sin un registro que se pueda abrir es mercadeo. Esta página es la lista de verificación: el cirujano, la clínica, y lo que este consultorio ya publicó sobre el Dr. Fulvio Correa.',
     checkTitle: 'Tres verificaciones antes de reservar',
@@ -77,6 +83,11 @@ const copy = {
       `<strong>La clínica, en el REPS.</strong> Pregunta dónde será la cirugía y si esa institución está inscrita en el REPS con el servicio quirúrgico habilitado. El <a href="${repsManual}">manual de habilitación</a> del Ministerio describe ese registro. La foto de un lobby no reemplaza la verificación.`,
     ],
     checksNote: 'La valoración y la cotización por escrito vienen después de esas tres. Tener seguidores en redes no es una credencial. El volumen de cirugías de un país no es un ranking de calidad.',
+    listsTitle: 'Lista de cirujanos plásticos certificados en Colombia: dónde consultarla',
+    listsHtml: [
+      `<p>Lo más cercano a una lista pública es el directorio de la SCCP. En <a href="${sccpDirectory}">Buscar cirujano</a> se puede consultar por nombre y por ciudad. El ReTHUS confirma que la especialidad está inscrita.</p>`,
+      '<p>No existe una lista oficial del gobierno que ordene a los cirujanos. Las listas de «los 10 mejores» que publican terceros se revisan nombre por nombre con las mismas tres verificaciones: ReTHUS, el directorio de la SCCP y la clínica en el REPS.</p>',
+    ],
     doctorTitle: 'Lo que ya está publicado sobre el Dr. Fulvio Correa',
     doctor: [
       'El Dr. Fulvio Correa es cirujano plástico en Cartagena de Indias, Colombia. El nombre completo que publica el consultorio es Fulvio Alexander Correa Vitola. Tiene más de 15 años de experiencia en cirugía plástica estética y reconstructiva y ha realizado más de 3.000 procedimientos. Esas cifras salen de la biografía oficial. No son un ranking.',
@@ -97,6 +108,7 @@ const copy = {
     faqTitle: 'Preguntas para elegir cirujano',
     faqs: [
       ['¿Quién es el mejor cirujano plástico de Colombia?', 'No hay un ranking oficial. Decir «el mejor» sin un registro que se pueda revisar es mercadeo. Verifica el ReTHUS, la membresía en la SCCP y que el servicio quirúrgico de la clínica esté habilitado en el REPS. Después pide una valoración y una cotización por escrito.'],
+      ['¿Existe una lista oficial de cirujanos plásticos certificados en Colombia?', 'La lista pública que se puede consultar es el directorio de la SCCP, Buscar cirujano, por nombre y por ciudad. El ReTHUS confirma que la especialidad está inscrita. No hay una lista oficial del gobierno que ordene a los cirujanos, y las de «los 10 mejores» publicadas por terceros se revisan nombre por nombre con esas mismas tres verificaciones.'],
       ['¿Cómo verifico a un cirujano plástico en la SCCP?', 'Usa el directorio de la sociedad y, si se afirma un perfil, ábrelo. El perfil del Dr. Fulvio Correa en la SCCP es público y lo lista como Miembro de Número. La membresía se puede confirmar. No promete un resultado.'],
       ['¿Qué es el ReTHUS?', 'Es el registro del Ministerio de Salud del talento humano en salud. La inscripción es la forma en que una persona queda autorizada para ejercer. El Dr. Correa está inscrito desde 2004, con especialización en cirugía plástica, reconstructiva y estética. El número de registro no se publica aquí.'],
       ['¿Dónde opera el Dr. Fulvio Correa?', 'La cirugía es en la Clínica CAPRI, en Cartagena. La valoración es en el consultorio del CC Ramblas, Manzanillo del Mar. Confirma la dirección de cada cita con el equipo. El teléfono de CAPRI es de la clínica, no del consultorio.'],
@@ -122,16 +134,21 @@ export function surgeonPage(lang, practice) {
   const contact = es ? '/es/contact/' : '/en/contact/';
   const bleph = es ? '/es/procedures/blepharoplasty/' : '/en/procedures/blepharoplasty/';
   const cta = id => `<button type="button" class="button" data-cta="${id}" data-open-contact aria-haspopup="dialog" aria-controls="contact-dialog">${esc(c.cta)}</button>`;
-  const body = `<section class="page-hero wrap" data-surface="charcoal"><p class="eyebrow">${esc(c.eyebrow)}</p><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p><p class="post-dates">${es ? 'Actualizado el' : 'Updated'} <time datetime="${es ? '2026-10-27' : '2026-10-21'}">${es ? '2026-10-27' : '2026-10-21'}</time></p>${cta('surgeon-hero')}</section>
+  const updated = '2026-12-14';
+  const body = `<section class="page-hero wrap" data-surface="charcoal"><p class="eyebrow">${esc(c.eyebrow)}</p><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p><p class="post-dates">${es ? 'Actualizado el' : 'Updated'} <time datetime="${updated}">${updated}</time></p>${cta('surgeon-hero')}</section>
 <section class="section wrap" data-surface="plum" id="verify"><h2>${esc(c.checkTitle)}</h2>${li(c.checks)}<div class="article-body">${para(c.checksNote)}</div></section>
+<section class="section wrap" data-surface="black" id="lists"><h2>${esc(c.listsTitle)}</h2><div class="article-body">${c.listsHtml.join('')}</div></section>
 <section class="section wrap" data-surface="charcoal" id="credentials"><h2>${esc(c.doctorTitle)}</h2><div class="article-body">${c.doctor.map(para).join('')}</div>${credentialsView(practice, lang)}${membershipView(practice, lang)}<p><a href="${sccpProfile}" target="_blank" rel="noopener">${es ? 'Perfil del Dr. Correa en la SCCP' : 'Dr. Correa’s SCCP profile'}</a></p><p><a href="${about}">${es ? 'Biografía del Dr. Fulvio Correa' : 'Biography of Dr. Fulvio Correa'}</a> · <a href="${capri}">${es ? 'Clínica CAPRI' : 'CAPRI Clinic'}</a> · <a href="${contact}">${es ? 'Contacto' : 'Contact'}</a></p>${es ? '<p>Si buscas el consultorio, entra por el <a href="/es/">cirujano plástico en Cartagena</a>. Esta página es la lista de verificación.</p>' : ''}</section>
 <section class="section wrap" data-surface="black"><h2>${esc(c.notTitle)}</h2>${li(c.not)}</section>
 <section class="section wrap" data-surface="plum" id="quote"><h2>${esc(c.quoteTitle)}</h2><div class="article-body">${para(c.quote)}<p><a href="${cost}">${es ? 'Agendar una valoración' : 'Book a valuation'}</a> · <a href="${bleph}">${es ? 'Blefaroplastia' : 'Blepharoplasty'}</a> · <a href="${house}">${es ? 'Casa de recuperación en Cartagena' : 'Recovery house in Cartagena'}</a> · <a href="${guide}">${es ? 'cirugía plástica en Colombia' : 'Plastic surgery in Colombia guide'}</a> · <a href="${procedures}">${es ? 'Procedimientos' : 'Procedures'}</a></p></div></section>
 ${googleReviewsHtml(lang)}
 <section class="section wrap" data-surface="black" id="faq"><h2>${esc(c.faqTitle)}</h2>${faqs(c.faqs)}</section>
 <section class="section wrap" data-surface="charcoal"><h2>${esc(c.closingTitle)}</h2><div class="article-body">${para(c.closing)}</div>${cta('surgeon-closing')}</section>`;
+  const origin = read('config.json').origin;
+  const pageUrl = origin + route;
   const schemas = [
-    {'@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang, mainEntity: c.faqs.map(([q, a]) => ({'@type': 'Question', name: q, acceptedAnswer: {'@type': 'Answer', text: a}}))},
+    {'@context':'https://schema.org','@type':'MedicalWebPage','@id':pageUrl+'#webpage',url:pageUrl,name:c.h1,description:c.description,inLanguage:lang,dateModified:updated,author:{'@id':origin+'/#physician'},reviewedBy:{'@type':'Physician','@id':origin+'/#physician',name:'Dr. Fulvio Correa'}},
+    {'@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang, dateModified: updated, mainEntity: c.faqs.map(([q, a]) => ({'@type': 'Question', name: q, acceptedAnswer: {'@type': 'Answer', text: a}}))},
   ];
-  return {title: c.title, description: c.description, h1: c.h1, body, schemas, updated: es ? '2026-10-27' : '2026-10-21', route};
+  return {title: c.title, description: c.description, h1: c.h1, body, schemas, updated, route};
 }

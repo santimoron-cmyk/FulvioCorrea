@@ -45,7 +45,8 @@ function portrait(alt) {
   return `<picture><source type="image/avif" srcset="${avif}" sizes="${sizes}"><img src="/assets/dr-fulvio-correa-plastic-surgeon-cartagena-1200.webp" alt="${esc(alt)}" width="1200" height="1500" srcset="${webp}" sizes="${sizes}" data-fixed-srcset="1" data-keep-loading="1" loading="lazy" decoding="async"></picture>`;
 }
 
-const updated = '2026-11-16';
+const updated = '2026-12-14';
+const reviewed = '2026-11-16';
 
 // Body copy may include [label](/path) or [label](https://…) links. Everything else is escaped.
 function rich(s) {
@@ -86,7 +87,7 @@ const copy = {
     h1: 'Plastic Surgery in Colombia',
     lead: 'People looking for plastic surgery in Colombia in 2026 usually want four answers: why patients travel here, what actually changes a quote, how to check a surgeon and a clinic, and how many days to plan. This page answers those from the practice in Cartagena. Surgery prices are not published. The written quote comes after the consultation. It is education, not a promise of a result.',
     cta: 'Request a virtual consultation',
-    checksTitle: 'How to choose a plastic surgeon in Colombia: 5 checks',
+    checksTitle: 'Before you book: 5 checks',
     checksIntro: 'There is no official ranking of the best plastic surgeons in Colombia. What you can do is check five facts before you pay or book a date. Each one is public or should be given to you in writing.',
     checks: [
       '**Look up the surgeon in ReTHUS.** It is the Ministry of Health’s [national registry of health professionals](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx), and registration is how a person is authorized to practice. Confirm the specialty in plastic surgery, not only a medical degree.',
@@ -96,11 +97,9 @@ const copy = {
       '**Ask for a written quote.** It should separate the surgeon, the anesthesia and the facility, list what is included, state the currency and how long it is valid, and explain follow-up after you fly home.',
     ],
     checksNote: 'For Dr. Fulvio Correa, the [SCCP profile](https://cirugiaplastica.org.co/author/correa-vitola-fulvio-alexander/) is public, and surgery is at [CAPRI Clinic](/en/capri-clinic/) in Cartagena. The sections below explain each check, what changes the cost, and how to plan the stay.',
-    bestTitle: 'Who is the best plastic surgeon in Colombia?',
+    bestTitle: 'Choosing among surgeons in Colombia',
     best: [
-      'There is no official ranking of the best plastic surgeon in Colombia. A claim of “the best” without a record anyone can check is marketing, not a clinical fact.',
-      'The way to answer is to use the five checks above: ReTHUS, SCCP membership, the clinic in REPS, a consultation, and a written quote.',
-      'These are facts about Dr. Fulvio Correa that you can check. They are not a rank. He is a [Miembro de Número of the SCCP](https://cirugiaplastica.org.co/author/correa-vitola-fulvio-alexander/). He has been registered in [ReTHUS](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx) since 2004. He has more than 15 years of experience and has performed more than 3,000 procedures. Surgery is at [CAPRI Clinic](/en/capri-clinic/) in Cartagena. None of that says he is the best, and none of it predicts the result of a case.',
+      'There is no official ranking of plastic surgeons in Colombia. Verify the records in ReTHUS and the SCCP, and confirm the clinic is in REPS. Then have a consultation and ask for a written quote, following the checklist on [best plastic surgeon in Colombia](/en/best-plastic-surgeon-colombia/).',
     ],
     whyTitle: 'Why patients consider Colombia',
     why: [
@@ -193,7 +192,6 @@ const copy = {
     readTitle: 'Guides that go further',
     faqTitle: 'Questions patients ask',
     faqs: [
-      ['Who is the best plastic surgeon in Colombia?', 'There is no official ranking of the best plastic surgeon in Colombia. A claim of “the best” without a record anyone can check is marketing. The way to choose is to verify ReTHUS, SCCP membership, that the clinic is in REPS, have a consultation, and ask for a written quote. Dr. Fulvio Correa is a Miembro de Número of the SCCP, has been registered in ReTHUS since 2004, has more than 15 years of experience, has performed more than 3,000 procedures, and operates at CAPRI Clinic in Cartagena. Those facts can be checked. They are not a rank and they do not predict the result of a case.'],
       ['Is plastic surgery in Colombia safe?', 'Safety depends on the surgeon, the facility and the plan for your own case, not on the country. ASPS, ISAPS and the CDC advise you to verify training, the clinic, anesthesia and follow-up before you travel. The CDC notes that accreditation is not a promise of a good outcome, and that infection is the most common complication among people who travel for medical care.'],
       ['How do I choose a plastic surgeon in Colombia?', 'Confirm specialist training in plastic surgery, look up membership in the Colombian Society of Plastic Surgery, and use the Ministry of Health ReTHUS registry. Then ask where the operation will take place and which services that facility currently has authorized in REPS. A social-media following is not a credential.'],
       ['Is there an official ranking of plastic surgeons in Colombia?', 'No. There is no official ranking. A flattering phrase in a search result is not a registry. Use the checks above, then decide after a consultation whether that surgeon is the right one for you.'],
@@ -240,7 +238,7 @@ const copy = {
     h1: 'Cirugía plástica en Colombia',
     lead: 'Quien busca cirugía plástica en Colombia en 2026 suele querer cuatro respuestas: por qué viajan otros pacientes, qué mueve una cotización, cómo revisar al cirujano y a la clínica, y cuántos días reservar. Esta página lo responde desde el consultorio en Cartagena. No se publican precios de cirugía. La cotización escrita sale después de la valoración. Es información, no una promesa de resultado.',
     cta: 'Solicitar valoración virtual',
-    checksTitle: 'Cómo elegir cirujano plástico en Colombia: 5 verificaciones',
+    checksTitle: 'Antes de reservar: 5 verificaciones',
     checksIntro: 'No existe un ranking oficial del mejor cirujano plástico en Colombia. Lo que sí puedes hacer es revisar cinco datos antes de pagar o de reservar una fecha. Cada uno es público o te lo deben entregar por escrito.',
     checks: [
       '**Busca al cirujano en el ReTHUS.** Es el [registro nacional del talento humano en salud](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx) del Ministerio de Salud, y la inscripción es la forma en que una persona queda autorizada para ejercer. Confirma la especialización en cirugía plástica, no solo el título de médico.',
@@ -250,11 +248,9 @@ const copy = {
       '**Pide la cotización por escrito.** Debe separar al cirujano, la anestesia y la clínica, decir qué incluye, indicar la moneda y hasta cuándo vale, y explicar el seguimiento cuando regreses a casa.',
     ],
     checksNote: 'En el caso del Dr. Fulvio Correa, el [perfil en la SCCP](https://cirugiaplastica.org.co/author/correa-vitola-fulvio-alexander/) es público, y la cirugía es en la [Clínica CAPRI](/es/capri-clinic/), en Cartagena. Las secciones de abajo explican cada verificación, qué mueve el costo y cómo planear la estadía.',
-    bestTitle: '¿Cuál es el mejor cirujano plástico de Colombia?',
+    bestTitle: 'Elegir entre cirujanos en Colombia',
     best: [
-      'No hay un ranking oficial del mejor cirujano plástico de Colombia. Quien se anuncia como «el mejor» sin una prueba que se pueda revisar está haciendo mercadeo, no entregando un dato clínico.',
-      'La forma de responder es verificar con las cinco comprobaciones de arriba: el ReTHUS, la membresía en la SCCP, la clínica en el REPS, una valoración y una cotización por escrito.',
-      'Estos son datos del Dr. Fulvio Correa que se pueden comprobar. No son un ranking. Es [Miembro de Número de la SCCP](https://cirugiaplastica.org.co/author/correa-vitola-fulvio-alexander/). Está inscrito en el [ReTHUS](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx) desde 2004. Tiene más de 15 años de experiencia y ha realizado más de 3.000 procedimientos. La cirugía es en la [Clínica CAPRI](/es/capri-clinic/), en Cartagena. Ninguno de esos datos dice que sea el mejor, ni predice el resultado de un caso.',
+      'No hay un ranking oficial de cirujanos plásticos en Colombia. Verifica los registros en el ReTHUS y en la SCCP, y confirma que la clínica esté en el REPS. Después pide una valoración y una cotización por escrito en la página [mejor cirujano plástico de Colombia](/es/mejor-cirujano-plastico-colombia/).',
     ],
     whyTitle: 'Por qué algunos pacientes miran a Colombia',
     why: [
@@ -347,7 +343,6 @@ const copy = {
     readTitle: 'Guías que profundizan',
     faqTitle: 'Preguntas frecuentes',
     faqs: [
-      ['¿Cuál es el mejor cirujano plástico de Colombia?', 'No hay un ranking oficial del mejor cirujano plástico de Colombia. Decir «el mejor» sin una prueba que se pueda revisar es mercadeo. La forma de elegir es verificar el ReTHUS, la membresía en la SCCP, que la clínica esté en el REPS, hacer una valoración y pedir la cotización por escrito. El Dr. Fulvio Correa es Miembro de Número de la SCCP, está inscrito en el ReTHUS desde 2004, tiene más de 15 años de experiencia, ha realizado más de 3.000 procedimientos y opera en la Clínica CAPRI, en Cartagena. Esos datos se pueden comprobar. No son un puesto en un ranking y no predicen el resultado de un caso.'],
       ['¿Es segura la cirugía plástica en Colombia?', 'La seguridad depende del cirujano, de la clínica y del plan de tu caso, no del país. La ASPS, ISAPS y los CDC recomiendan verificar la formación, el centro, la anestesia y el seguimiento antes de viajar. Los CDC aclaran que una acreditación no promete un buen resultado, y que la infección es la complicación más frecuente entre quienes viajan para recibir atención médica.'],
       ['¿Cómo elijo un cirujano plástico en Colombia?', 'Confirma la especialización en cirugía plástica, busca la membresía en la Sociedad Colombiana de Cirugía Plástica y consulta el ReTHUS del Ministerio de Salud. Después pregunta dónde será la cirugía y qué servicios tiene hoy habilitados ese centro en el REPS. Tener seguidores en redes no es una credencial.'],
       ['¿Hay un ranking oficial de cirujanos plásticos en Colombia?', 'No. No existe un ranking oficial. Una frase elogiosa en un buscador no es un registro. Usa las verificaciones de arriba y decide en la valoración si ese cirujano es el adecuado para ti.'],
@@ -408,7 +403,7 @@ export function colombiaGuide(lang, practice, procedures, posts, origin) {
   const procs = order.map(slug => procedures.find(p => p.lang === lang && p.slug === slug && p.offeredConfirmed)).filter(Boolean);
   const guides = reading[lang].map(([slug, label]) => ({slug, label, post: posts.find(p => p.lang === lang && p.slug === slug)})).filter(x => x.post);
   const officeBase = es ? 'consultorio-cirugia-plastica-recepcion-cartagena' : 'plastic-surgery-office-reception-cartagena';
-  const byline = `<p class="post-dates">${es ? 'Actualizado el' : 'Last updated'} <time datetime="${updated}">${updated}</time></p><p class="reviewed">${es ? 'Revisado médicamente por' : 'Medically reviewed by'} Dr. Fulvio Correa · <time datetime="${updated}">${updated}</time></p>`;
+  const byline = `<p class="post-dates">${es ? 'Actualizado el' : 'Last updated'} <time datetime="${updated}">${updated}</time></p><p class="reviewed">${es ? 'Revisado médicamente por' : 'Medically reviewed by'} Dr. Fulvio Correa · <time datetime="${reviewed}">${reviewed}</time></p>`;
   const days = `<div class="article-body">${c.steps.map(([title, text]) => `<h3>${esc(title)}</h3><p>${rich(text)}</p>`).join('')}</div>`;
   const shortAnswer = `<section class="section wrap" data-surface="black" id="short-answer"><h2>${esc(c.shortTitle)}</h2>${prose([c.shortLead])}${bullets(c.shortPoints)}${prose([c.shortMore])}${cta('colombia-short')}</section>`;
   const body = `<section class="page-hero wrap" data-surface="charcoal"><p class="eyebrow">${esc(c.eyebrow)}</p><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p>${c.split ? prose([c.split]) : ''}${byline}${cta('colombia-hero')}</section>
@@ -429,7 +424,7 @@ ${shortAnswer}
 <section class="section wrap sources" data-surface="plum"><h2>${esc(c.sourcesTitle)}</h2><ul>${sources.map(([url, name]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}<span aria-hidden="true">↗</span></a></li>`).join('')}</ul></section>
 <section class="section wrap" data-surface="charcoal"><h2>${esc(c.closingTitle)}</h2>${prose([c.closing])}${cta('colombia-closing')}</section>`;
   const schemas = [
-    {'@context':'https://schema.org','@type':'MedicalWebPage','@id':origin + route + '#webpage',url:origin + route,name:c.h1,description:c.description,inLanguage:lang,dateModified:updated,lastReviewed:updated,reviewedBy:{'@type':'Physician','@id':origin + '/#physician',name:'Dr. Fulvio Correa'},about:{'@type':'MedicalSpecialty',name:es ? 'Cirugía plástica' : 'Plastic surgery'},mainEntity:{'@id':origin + '/#physician'}},
+    {'@context':'https://schema.org','@type':'MedicalWebPage','@id':origin + route + '#webpage',url:origin + route,name:c.h1,description:c.description,inLanguage:lang,dateModified:updated,lastReviewed:reviewed,reviewedBy:{'@type':'Physician','@id':origin + '/#physician',name:'Dr. Fulvio Correa'},about:{'@type':'MedicalSpecialty',name:es ? 'Cirugía plástica' : 'Plastic surgery'},mainEntity:{'@id':origin + '/#physician'}},
     {'@context':'https://schema.org','@type':'FAQPage',inLanguage:lang,mainEntity:c.faqs.map(([q, a]) => ({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
   ];
   return {body, title:c.title, description:c.description, schemas, updated};
