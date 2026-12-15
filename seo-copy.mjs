@@ -6,7 +6,7 @@ const homeDescEs = 'Cirujano plástico en Cartagena. Dr. Fulvio Correa, Miembro 
 const proceduresDescEn = 'Plastic surgery procedures in Cartagena with Dr. Fulvio Correa: face, breast and body. Each plan starts with an individual consultation.';
 const proceduresDescEs = 'Procedimientos de cirugía plástica en Cartagena con el Dr. Fulvio Correa: rostro, mamas y cuerpo. El plan empieza en una valoración individual.';
 const aboutDescEn = 'Plastic surgeon in Cartagena, Colombia with 15+ years of experience and 3,000+ procedures. SCCP member focused on breast surgery and body contouring.';
-const aboutDescEs = 'Formación del Dr. Fulvio Correa: medicina en la Universidad de Cartagena, posgrado en el Instituto Ivo Pitanguy y Miembro de Número de la SCCP.';
+const aboutDescEs = 'Cirujano plástico en Cartagena. Dr. Fulvio Correa: más de 15 años, más de 3.000 procedimientos, formación con Ivo Pitanguy y Miembro de Número de la SCCP.';
 const faqDescEn = 'Questions about plastic surgery in Cartagena: consultations, planning, recovery and travel. Answers from the practice of Dr. Fulvio Correa.';
 const faqDescEs = 'Preguntas sobre cirugía plástica en Cartagena: valoración, planificación, recuperación y viaje. Respuestas del consultorio del Dr. Fulvio Correa.';
 const resourcesDescEn = 'Patient resources for plastic surgery in Cartagena: consultation checklist, travel notes and questions to prepare before you meet Dr. Fulvio Correa.';
@@ -51,8 +51,8 @@ export const seo = {
     proceduresTitle: 'Procedimientos en Cartagena',
     proceduresDesc: proceduresDescEs,
     proceduresH2: 'Procedimientos en el consultorio',
-    aboutH1: 'Formación y experiencia del Dr. Fulvio Correa',
-    aboutTitle: 'Formación y experiencia del cirujano',
+    aboutH1: 'Cirujano plástico en Cartagena',
+    aboutTitle: 'Cirujano plástico en Cartagena · SCCP',
     aboutDesc: aboutDescEs,
     faqH1: 'Preguntas de cirugía plástica en Cartagena',
     faqTitle: 'Preguntas frecuentes, Cartagena',
