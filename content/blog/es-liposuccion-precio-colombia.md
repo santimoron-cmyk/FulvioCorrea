@@ -1,8 +1,8 @@
 ---
-title: "¿Cuánto cuesta una lipo en Colombia? Precios de liposucción"
-description: "Qué mirar para saber cuánto cuesta una lipo o lipoescultura en Colombia: el plan se cotiza tras la valoración en Cartagena."
-seoTitle: "Precio de la lipo en Colombia: qué incluye"
-seoDescription: "Qué incluye una cotización de lipo en Colombia, qué cambia el costo y cómo compararla. El plan se escribe tras la valoración en Cartagena."
+title: "¿Cuánto cuesta una lipo o lipoescultura en Colombia?"
+description: "Cuánto vale una lipo o lipoescultura en Colombia depende de zonas, técnica y recuperación. Qué incluye la cotización y cómo compararla en Cartagena."
+seoTitle: "Cuánto cuesta una lipoescultura en Colombia y qué incluye"
+seoDescription: "Cuánto vale una lipo o lipoescultura en Colombia depende de zonas, técnica y recuperación. Qué incluye la cotización y cómo compararla en Cartagena."
 slug: "liposuccion-precio-colombia"
 lang: "es"
 category: "Body Contouring"
@@ -10,7 +10,7 @@ tags: ["liposuccion-colombia", "liposuccion-precio", "lipoescultura-precio", "li
 cover: "/assets/blog-liposuction-colombia-cost.webp"
 coverAlt: "Mujer con una camisa holgada de lino verde salvia caminando por una calle colonial sombreada de Cartagena, con un bolso de paja al hombro y una carpeta cerrada contra el pecho"
 date: "2026-10-30"
-updated: "2026-11-13"
+updated: "2026-12-16"
 author: "fulvio-correa"
 translationOf: "liposuction-colombia-cost"
 sources: ["https://fulviocorrea.com/es/agendar-valoracion/","https://www.mayoclinic.org/es/tests-procedures/liposuction/about/pac-20384586","https://medlineplus.gov/spanish/ency/article/002985.htm","https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/es-es/articles/13090597036315-Existen-restricciones-de-viaje-para-pasajeros-con-condiciones-m%C3%A9dicas-especiales","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html","https://cirugiaplastica.org.co/buscar-cirujano/","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx"]
@@ -33,9 +33,9 @@ review_date: ""
 - Las noches en Cartagena van en el mismo presupuesto: alojamiento, comida, transporte y acompañante.
 - La cotización escrita y comparable llega después de la valoración, virtual o presencial, que vale USD 150 (COP 400.000) y no es un precio de cirugía.
 
-## Cuatro nombres, cuatro planes distintos
+## Lipo, liposucción, lipoescultura y lipo HD: cuatro planes distintos
 
-"Lipo" se usa para planes muy diferentes. Antes de comparar una cotización, busca la fila que corresponde a lo que de verdad quieres hacerte.
+"Lipo" se usa para planes muy diferentes. Mayo Clinic y MedlinePlus describen la liposucción como la extracción de grasa localizada por succión para mejorar el contorno; la SCCP publica ese mismo procedimiento como lipoescultura (también lipectomía por aspiración), y una lipoescultura HD (Liposurg) es un plan de definición que se cotiza aparte de una liposucción que solo reduce volumen. Antes de comparar una cotización, busca la fila que corresponde a lo que de verdad quieres hacerte.
 
 | Lo que buscas | Cómo se suele llamar | Cómo se cotiza en Cartagena |
 |---|---|---|
@@ -94,6 +94,18 @@ Mayo Clinic también explica que la mayoría de las personas usa prendas de comp
 4. Pide la moneda y, si es en pesos, la fecha de la TRM.
 5. Verifica quién opera: el [ReTHUS](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx) y, si te mencionan la membresía, el [buscador de cirujanos de la SCCP](https://cirugiaplastica.org.co/buscar-cirujano/).
 
+Pide a cualquier cirujano que detalle estos renglones en una cotización escrita de lipoescultura. Si uno no está escrito, no lo des por incluido.
+
+1. Honorarios del cirujano.
+2. Anestesiólogo.
+3. Quirófano e institución.
+4. Hospitalización de una noche, si el plan la incluye.
+5. Faja de compresión.
+6. Medicación.
+7. Controles después de la cirugía.
+8. Drenaje linfático o masajes, si el plan los incluye.
+9. Lo que suma el viaje y no forma parte de la cirugía: vuelos, alojamiento y acompañante.
+
 Qué llevar y qué preguntar en la valoración está en [planear la liposucción en Cartagena](/es/blog/liposuccion-colombia/), y la lista completa para comparar cirujanos en [cómo elegir al mejor cirujano plástico en Colombia](/es/mejor-cirujano-plastico-colombia/).
 
 ## Dónde encaja el Dr. Fulvio Correa
@@ -106,8 +118,11 @@ Para recibir una cotización escrita de liposucción, escríbele a Sofía. Ella 
 
 ## Preguntas frecuentes
 
-**¿Cuánto cuesta una lipo en Colombia con el Dr. Fulvio Correa?**
-No hay un precio de cirugía publicado. La lipoescultura HD y la liposucción que no es HD se cotizan por caso después de la valoración, porque las zonas, la técnica y la clínica cambian el plan.
+**¿Cuánto vale una lipo en Colombia?**
+No hay un precio de cirugía publicado. La cotización escrita llega después de la valoración, virtual o presencial, que cuesta USD 150 (COP 400.000). La cambian las zonas, si el plan reduce volumen o busca definición con lipoescultura HD, y si se combina con otro procedimiento.
+
+**¿La lipoescultura cuesta lo mismo que la liposucción?**
+No. Son planes distintos y cada uno se cotiza por caso después de la valoración. La lipoescultura HD está listada como Liposurg.
 
 **¿Cuánto cuesta sumar brazos o piernas?**
 No hay un precio publicado de adicional. Brazos o piernas se cotizan con el plan principal, porque cada zona extra cambia el tiempo de quirófano, la anestesia y la recuperación.
@@ -127,7 +142,7 @@ Depende del plan que se define en la valoración. El procedimiento se explica en
 **¿Cuántos días debo presupuestar en Cartagena?**
 Al menos 14 días después de la liposucción si vuelas con Avianca, o 15 si se combinan procedimientos corporales, más tus días previos. Tu cirujano confirma la fecha después de examinarte.
 
-¿Prefieres leer en inglés? Consulta la guía gemela: <a href="/blog/liposuction-colombia-cost/" data-language="en" hreflang="en" lang="en">Liposuction Cost in Colombia: What the Quote Includes</a>.
+¿Prefieres leer en inglés? Consulta la guía gemela: <a href="/blog/liposuction-colombia-cost/" data-language="en" hreflang="en" lang="en">How Much Is Lipo in Colombia? What a Liposuction Quote Includes</a>.
 
 ## Fuentes / Referencias médicas
 

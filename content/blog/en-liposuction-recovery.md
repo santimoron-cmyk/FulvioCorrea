@@ -10,7 +10,7 @@ tags: ["liposuction-recovery", "liposuction-recovery-time", "lipo-recovery", "co
 cover: "/assets/blog-liposuction-recovery.webp"
 coverAlt: "Woman in a loose linen dress and sun hat walking slowly along Cartagena's old city wall in the late afternoon, with the sea behind her"
 date: "2026-10-21"
-updated: "2026-11-11"
+updated: "2026-12-16"
 author: "fulvio-correa"
 translationOf: "recuperacion-liposuccion"
 sources: ["https://www.plasticsurgery.org/cosmetic-procedures/liposuction/recovery","https://www.theaestheticsociety.org/procedures/body/liposuction/aftercare-recovery","https://www.mayoclinic.org/tests-procedures/liposuction/about/pac-20384586","https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/liposuction/","https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://www.plasticsurgery.org/news/articles/eight-ways-to-make-liposuction-recovery-a-breeze","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/en-us/articles/13090597036315-Are-there-any-travel-restrictions-for-passengers-with-special-medical-conditions","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html","https://www.cdc.gov/blood-clots/risk-factors/travel.html","https://my.clevelandclinic.org/health/treatments/11009-liposuction","https://health.clevelandclinic.org/how-to-get-rid-of-a-double-chin","https://www.plasticsurgery.org/news/blog/the-importance-of-compression-after-plastic-surgery","https://www.plasticsurgery.org/news/articles/sculpting-the-male-jawline-chin-and-neck-contouring-101","https://pmc.ncbi.nlm.nih.gov/articles/PMC3901919/","https://pmc.ncbi.nlm.nih.gov/articles/PMC10519563/"]
@@ -178,7 +178,7 @@ Plan the trip around the flight home, not the surgery date. Count the arrival da
 4. A pre-flight check with your surgeon and the medical certificate if your airline requires one.
 5. A margin of a few days in case clearance comes later than planned.
 
-Where you spend those days matters. Some patients choose a recovery house with nursing support and others choose a hotel or apartment with a companion; the trade-offs are in our guide to [recovery houses in Cartagena](/recovery-house-cartagena/). If you are still planning the budget, [book a valuation](/book-consultation/) and the written quote is what applies to your case. The consultation fee is USD 150 / COP 400,000.
+Where you spend those days matters. Some patients choose a recovery house with nursing support and others choose a hotel or apartment with a companion; the trade-offs are in our guide to [recovery houses in Cartagena](/recovery-house-cartagena/). If you are still planning the budget, [how much lipo costs in Colombia](/blog/liposuction-colombia-cost/) explains what a written quote should list, and you can [book a valuation](/book-consultation/) for the figure that applies to your case. The consultation fee is USD 150 / COP 400,000.
 
 ### Heat, sun and the city
 

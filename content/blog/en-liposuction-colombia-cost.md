@@ -1,8 +1,8 @@
 ---
-title: "Liposuction Cost in Colombia: What the Quote Includes"
-description: "What a liposuction quote in Colombia includes, what changes the cost, and how to compare surgeons. The plan is written after a valuation in Cartagena."
-seoTitle: "Liposuction Cost in Colombia: What the Quote Includes"
-seoDescription: "What a liposuction quote in Colombia includes, what changes the cost, and how to compare surgeons. The plan is written after a valuation in Cartagena."
+title: "How Much Is Lipo in Colombia? What a Liposuction Quote Includes"
+description: "How much lipo costs in Colombia depends on areas, technique and recovery. What a liposuction quote in Cartagena includes and how to compare surgeons."
+seoTitle: "How Much Is Lipo in Colombia? Liposuction Cost Guide"
+seoDescription: "How much lipo costs in Colombia depends on areas, technique and recovery. What a liposuction quote in Cartagena includes and how to compare surgeons."
 slug: "liposuction-colombia-cost"
 lang: "en"
 category: "Body Contouring"
@@ -10,7 +10,7 @@ tags: ["liposuction-colombia", "liposuction-cost", "lipo-colombia-cost", "hd-lip
 cover: "/assets/blog-liposuction-colombia-cost.webp"
 coverAlt: "Woman in a loose sage-green linen shirt walking along a shaded colonial street in Cartagena with a straw tote on her shoulder and a closed folder held against her chest"
 date: "2026-10-30"
-updated: "2026-11-13"
+updated: "2026-12-16"
 author: "fulvio-correa"
 translationOf: "liposuccion-precio-colombia"
 sources: ["https://fulviocorrea.com/book-consultation/","https://www.mayoclinic.org/tests-procedures/liposuction/about/pac-20384586","https://www.plasticsurgery.org/cosmetic-procedures/liposuction","https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/en-us/articles/13090597036315-Are-there-any-travel-restrictions-for-passengers-with-special-medical-conditions","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html","https://cirugiaplastica.org.co/buscar-cirujano/","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx"]
@@ -23,7 +23,16 @@ reviewed_by: ""
 review_date: ""
 ---
 
-**How much liposuction costs in Colombia is written after a valuation, because the plan depends on which areas are treated, whether the goal is volume or definition, and whether another procedure is combined.** With Dr. Fulvio Correa in Cartagena there is no published surgery price. HD liposculpture (listed as Liposurg), arms or legs added to a plan, retraction technology when the plan uses it, and liposuction that is not HD are all quoted per case. A price "per area" that you saw online only compares if it describes the same surgery. The valuation, virtual or in person, is USD 150 / COP 400,000. That fee is the consultation. It is not a surgery price. [Book the valuation](/book-consultation/) when you want the written figure.
+**How much liposuction costs in Colombia is written after a valuation, because the plan depends on which areas are treated, whether the goal is volume or definition, and whether another procedure is combined.** With Dr. Fulvio Correa in Cartagena there is no published surgery price. A price per area that you saw online only compares if it describes the same surgery. [Book the valuation](/book-consultation/) when you want the written figure.
+
+## How much is lipo in Colombia? The short answer
+
+- The areas treated change the quote. "One area" can mean the lower abdomen alone or the whole abdomen with the flanks, and more areas change operating time.
+- Volume and definition are different plans. HD liposculpture (listed as Liposurg) is quoted on its own, not as simple liposuction.
+- A combined procedure or fat transfer, such as a lipoabdominoplasty or fat moved to the buttocks and hips, is its own plan and is quoted per case.
+- Recovery nights in Cartagena belong in the same budget: lodging, meals, local transport and a companion.
+
+The valuation, virtual or in person, is USD 150 / COP 400,000. That fee is the consultation. It is not a surgery price.
 
 ## What changes the cost of liposuction
 
@@ -75,7 +84,7 @@ If a line is not written in the quote, treat it as not included until someone co
 
 The nights in Cartagena belong in the same budget. The American Society of Plastic Surgeons (ASPS) suggests waiting 5 to 7 days before flying after body procedures such as liposuction. Avianca lists 14 days after liposuction and 15 if two or more body procedures are combined, and asks for a medical document issued no more than 10 days before the flight. Mayo Clinic notes that most people wear compression garments for a few weeks. Lodging, meals, local transport and a companion go on the same list as the quote. The week-by-week plan is in [liposuction recovery](/blog/liposuction-recovery/), and where to stay is in [recovery house in Cartagena](/recovery-house-cartagena/). The recovery house has no package price.
 
-## How to compare quotes and red flags
+## How to compare liposuction surgeons and quotes in Colombia
 
 1. Send front, side and back photos and say which areas bother you. The [international patients](/international-patients/) program starts this way.
 2. Ask whether the plan is liposuction or HD liposculpture, and which areas are included.
@@ -83,6 +92,8 @@ The nights in Cartagena belong in the same budget. The American Society of Plast
 4. Ask for the currency and, in pesos, the exchange-rate date.
 5. Check who operates: the [ReTHUS registry](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx) and, if membership is claimed, the [SCCP surgeon search](https://cirugiaplastica.org.co/buscar-cirujano/). Ask for the facility's name and whether it is authorized for surgery.
 6. Ask what happens if you need another visit before you are cleared to fly.
+
+You can confirm SCCP membership on the society's site, [cirugiaplastica.org.co](https://cirugiaplastica.org.co/buscar-cirujano/).
 
 What to bring to the consultation is in [planning liposuction in Cartagena](/blog/liposuction-cartagena/). The longer surgeon checklist is in [how to choose a plastic surgeon in Colombia](/best-plastic-surgeon-colombia/). The ASPS [briefing paper on cosmetic surgery tourism](https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism) says to verify credentials and plan follow-up before you travel.
 
@@ -96,8 +107,11 @@ To get a written liposuction quote, [book the valuation](/book-consultation/). S
 
 ## Frequently asked questions
 
-**How much does liposuction cost in Colombia?**
-There is no published surgery price. HD liposculpture and liposuction that is not HD are both quoted after a valuation, because the areas, the technique and the facility change the plan.
+**How much is lipo in Colombia?**
+There is no published surgery price. The written quote comes after the valuation, which costs USD 150 / COP 400,000, virtual or in person. The areas treated, whether the goal is volume or HD definition, and any combined procedure are what change it.
+
+**Is HD liposculpture priced the same as liposuction?**
+No. They are different plans, and each one is quoted per case after the valuation. HD liposculpture is listed as Liposurg.
 
 **What does a liposuction quote include?**
 Ask it to name the areas and whether the plan is HD, plus anesthesia, the clinic or hospital, lab tests, the garment, medication, follow-up visits and any prescribed post-op care.
@@ -114,7 +128,7 @@ USD 150 / COP 400,000, virtual or in person. It is not a surgery price.
 **How many days should I budget in Cartagena?**
 At least 14 days after liposuction if you fly Avianca, or 15 if body procedures are combined, plus the days before surgery. Your surgeon confirms the date after examining you.
 
-Prefer Spanish? Read the twin guide: <a href="/es/blog/liposuccion-precio-colombia/" data-language="es" hreflang="es" lang="es">Precio de la lipo en Colombia: qué incluye la cotización</a>.
+Prefer Spanish? Read the twin guide: <a href="/es/blog/liposuccion-precio-colombia/" data-language="es" hreflang="es" lang="es">¿Cuánto cuesta una lipo o lipoescultura en Colombia?</a>.
 
 ## Sources / Medical references
 
