@@ -93,8 +93,6 @@ The nights in Cartagena belong in the same budget. The American Society of Plast
 5. Check who operates: the [ReTHUS registry](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx) and, if membership is claimed, the [SCCP surgeon search](https://cirugiaplastica.org.co/buscar-cirujano/). Ask for the facility's name and whether it is authorized for surgery.
 6. Ask what happens if you need another visit before you are cleared to fly.
 
-You can confirm SCCP membership on the society's site, [cirugiaplastica.org.co](https://cirugiaplastica.org.co/buscar-cirujano/).
-
 What to bring to the consultation is in [planning liposuction in Cartagena](/blog/liposuction-cartagena/). The longer surgeon checklist is in [how to choose a plastic surgeon in Colombia](/best-plastic-surgeon-colombia/). The ASPS [briefing paper on cosmetic surgery tourism](https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism) says to verify credentials and plan follow-up before you travel.
 
 ## Where Dr. Fulvio Correa fits
