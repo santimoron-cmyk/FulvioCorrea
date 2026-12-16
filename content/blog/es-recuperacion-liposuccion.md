@@ -10,7 +10,7 @@ tags: ["recuperacion-liposuccion", "postoperatorio-liposuccion", "faja-despues-d
 cover: "/assets/blog-liposuction-recovery.webp"
 coverAlt: "Mujer con vestido holgado de lino y sombrero caminando despacio por la muralla de Cartagena al final de la tarde, con el mar al fondo"
 date: "2026-10-21"
-updated: "2026-11-11"
+updated: "2026-12-16"
 author: "fulvio-correa"
 translationOf: "liposuction-recovery"
 sources: ["https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://medlineplus.gov/spanish/ency/article/002985.htm","https://www.mayoclinic.org/es/tests-procedures/liposuction/about/pac-20384586","https://www.plasticsurgery.org/cosmetic-procedures/liposucci%C3%B3n/mi%20recuperacion","https://www.plasticsurgery.org/cosmetic-procedures/liposuction/recovery","https://www.theaestheticsociety.org/procedures/body/liposuction/aftercare-recovery","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/es-es/articles/13090597036315-Existen-restricciones-de-viaje-para-pasajeros-con-condiciones-m%C3%A9dicas-especiales","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html","https://www.cdc.gov/blood-clots/risk-factors/travel.html","https://my.clevelandclinic.org/health/treatments/11009-liposuction","https://health.clevelandclinic.org/how-to-get-rid-of-a-double-chin","https://www.plasticsurgery.org/news/blog/the-importance-of-compression-after-plastic-surgery","https://www.plasticsurgery.org/news/articles/sculpting-the-male-jawline-chin-and-neck-contouring-101","https://pmc.ncbi.nlm.nih.gov/articles/PMC3901919/","https://pmc.ncbi.nlm.nih.gov/articles/PMC10519563/"]
@@ -180,7 +180,7 @@ Para calcular la estadía:
 4. Un control antes de viajar y el certificado médico si la aerolínea lo pide.
 5. Unos días de margen por si la autorización llega más tarde.
 
-Dónde pasas esos días también cuenta. Hay quien elige una casa de recuperación con apoyo de enfermería y quien prefiere un hotel o apartamento con un acompañante; las diferencias están en la guía de [casas de recuperación en Cartagena](/es/casa-de-recuperacion-cartagena/). Si todavía estás armando el presupuesto, [agenda la valoración](/es/book-consultation/): la cotización escrita es la que aplica a tu caso. La valoración cuesta USD 150 / COP 400.000.
+Dónde pasas esos días también cuenta. Hay quien elige una casa de recuperación con apoyo de enfermería y quien prefiere un hotel o apartamento con un acompañante; las diferencias están en la guía de [casas de recuperación en Cartagena](/es/casa-de-recuperacion-cartagena/). Si todavía estás armando el presupuesto, [cuánto cuesta una lipoescultura en Colombia](/es/blog/liposuccion-precio-colombia/) explica qué debe detallar la cotización, y puedes [agendar la valoración](/es/book-consultation/) para la cifra de tu caso. La valoración cuesta USD 150 / COP 400.000.
 
 La ASPS y el CDC advierten que las actividades típicas de vacaciones después de una cirugía, como tomar el sol, nadar, beber alcohol o hacer recorridos largos a pie o en bus, pueden afectar la cicatrización. Caminar un rato a la sombra, temprano o al final de la tarde, sí es parte de la recuperación. En el vuelo de regreso, levántate y mueve las piernas con frecuencia: el CDC considera la cirugía reciente un factor de riesgo de coágulos en viajes de más de cuatro horas. Antes de irte, pide copia de tu historia clínica.
 

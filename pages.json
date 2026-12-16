@@ -2713,7 +2713,7 @@
     "lang": "en",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-13",
+    "updated": "2026-12-16",
     "schemas": [],
     "alternates": [
       {
@@ -2766,7 +2766,7 @@
     "lang": "en",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-13",
+    "updated": "2026-12-16",
     "schemas": [],
     "alternates": [
       {
@@ -2785,7 +2785,7 @@
     "lang": "en",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-11",
+    "updated": "2026-12-16",
     "schemas": [],
     "alternates": [
       {
@@ -2838,14 +2838,14 @@
     "lang": "en",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-13",
+    "updated": "2026-12-16",
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "Liposuction Cost in Colombia: What the Quote Includes",
+        "headline": "How Much Is Lipo in Colombia? What a Liposuction Quote Includes",
         "datePublished": "2026-10-30",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-16",
         "inLanguage": "en",
         "image": [
           "https://fulviocorrea.com/assets/blog-liposuction-colombia-cost.webp",
@@ -2877,10 +2877,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does liposuction cost in Colombia?",
+            "name": "How much is lipo in Colombia?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "There is no published surgery price. HD liposculpture and liposuction that is not HD are both quoted after a valuation, because the areas, the technique and the facility change the plan."
+              "text": "There is no published surgery price. The written quote comes after the valuation, which costs USD 150 / COP 400,000, virtual or in person. The areas treated, whether the goal is volume or HD definition, and any combined procedure are what change it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is HD liposculpture priced the same as liposuction?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. They are different plans, and each one is quoted per case after the valuation. HD liposculpture is listed as Liposurg."
             }
           },
           {
@@ -3266,14 +3274,14 @@
     "lang": "en",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-11",
+    "updated": "2026-12-16",
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         "headline": "Liposuction Recovery Time: A Week-by-Week Timeline",
         "datePublished": "2026-10-21",
-        "dateModified": "2026-11-11",
+        "dateModified": "2026-12-16",
         "inLanguage": "en",
         "image": [
           "https://fulviocorrea.com/assets/blog-liposuction-recovery.webp",
@@ -3823,14 +3831,14 @@
     "lang": "en",
     "ads": false,
     "noindex": false,
-    "updated": "2026-10-27",
+    "updated": "2026-12-16",
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         "headline": "Tummy Tuck vs Liposuction: Which One Do You Need?",
         "datePublished": "2026-10-12",
-        "dateModified": "2026-10-27",
+        "dateModified": "2026-12-16",
         "inLanguage": "en",
         "image": [
           "https://fulviocorrea.com/assets/blog-tummy-tuck-vs-liposuction.webp",
@@ -4754,7 +4762,7 @@
     "lang": "es",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-13",
+    "updated": "2026-12-16",
     "schemas": [],
     "alternates": [
       {
@@ -4807,7 +4815,7 @@
     "lang": "es",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-13",
+    "updated": "2026-12-16",
     "schemas": [],
     "alternates": [
       {
@@ -4826,7 +4834,7 @@
     "lang": "es",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-11",
+    "updated": "2026-12-16",
     "schemas": [],
     "alternates": [
       {
@@ -4879,14 +4887,14 @@
     "lang": "es",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-13",
+    "updated": "2026-12-16",
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "¿Cuánto cuesta una lipo en Colombia? Precios de liposucción",
+        "headline": "¿Cuánto cuesta una lipo o lipoescultura en Colombia?",
         "datePublished": "2026-10-30",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-16",
         "inLanguage": "es",
         "image": [
           "https://fulviocorrea.com/assets/blog-liposuction-colombia-cost.webp",
@@ -4918,10 +4926,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Cuánto cuesta una lipo en Colombia con el Dr. Fulvio Correa?",
+            "name": "¿Cuánto vale una lipo en Colombia?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No hay un precio de cirugía publicado. La lipoescultura HD y la liposucción que no es HD se cotizan por caso después de la valoración, porque las zonas, la técnica y la clínica cambian el plan."
+              "text": "No hay un precio de cirugía publicado. La cotización escrita llega después de la valoración, virtual o presencial, que cuesta USD 150 (COP 400.000). La cambian las zonas, si el plan reduce volumen o busca definición con lipoescultura HD, y si se combina con otro procedimiento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿La lipoescultura cuesta lo mismo que la liposucción?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Son planes distintos y cada uno se cotiza por caso después de la valoración. La lipoescultura HD está listada como Liposurg."
             }
           },
           {
@@ -5315,14 +5331,14 @@
     "lang": "es",
     "ads": false,
     "noindex": false,
-    "updated": "2026-11-11",
+    "updated": "2026-12-16",
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         "headline": "Recuperación de la liposucción: tiempos, faja y viaje",
         "datePublished": "2026-10-21",
-        "dateModified": "2026-11-11",
+        "dateModified": "2026-12-16",
         "inLanguage": "es",
         "image": [
           "https://fulviocorrea.com/assets/blog-liposuction-recovery.webp",
@@ -5981,14 +5997,14 @@
     "lang": "es",
     "ads": false,
     "noindex": false,
-    "updated": "2026-10-27",
+    "updated": "2026-12-16",
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         "headline": "¿Abdominoplastia o liposucción? Cómo saber cuál necesitas",
         "datePublished": "2026-10-12",
-        "dateModified": "2026-10-27",
+        "dateModified": "2026-12-16",
         "inLanguage": "es",
         "image": [
           "https://fulviocorrea.com/assets/blog-tummy-tuck-vs-liposuction.webp",
