@@ -2,11 +2,17 @@ import {esc} from './editorial.mjs';
 import fs from 'node:fs';
 // Surgical clinic where Dr. Correa operates (data/facility.json); referenced from the Physician node as hospitalAffiliation.
 function clinicData(){try{return JSON.parse(fs.readFileSync('data/facility.json','utf8'));}catch{return null;}}
+// Founding practice (data/practice.json partnership): name and url only. Never an address.
+function partnershipNodes(practice){
+ const p=practice.partnership;
+ if(!p?.name)return [];
+ return [{'@type':'MedicalOrganization',name:p.name,...(typeof p.url==='string'&&p.url?{url:p.url}:{})}];
+}
 export function membershipNodes(practice){
  return [...(practice.societies||[]).map(s=>{
   const organization={'@type':'MedicalOrganization',name:s.name,...(s.alternateName?{alternateName:s.alternateName}:{}),url:s.url||new URL(s.source).origin+'/',sameAs:s.source};
   return s.role?{'@type':'OrganizationRole',roleName:s.role,memberOf:organization}:organization;
- }),...(practice.affiliations||[]).map(a=>({'@type':'MedicalOrganization',name:a.name,...(a.alternateName?{alternateName:a.alternateName}:{})}))];
+ }),...(practice.affiliations||[]).map(a=>({'@type':'MedicalOrganization',name:a.name,...(a.alternateName?{alternateName:a.alternateName}:{})})),...partnershipNodes(practice)];
 }
 export function credentialNodes(practice,lang='en'){
  return (practice.credentials||[]).map(c=>({'@type':'EducationalOccupationalCredential',name:c.name[lang]||c.name.en,credentialCategory:c.credentialCategory,...(c.recognizedBy?{recognizedBy:{'@type':c.recognizedBy.type,name:c.recognizedBy.name,...(c.recognizedBy.url?{url:c.recognizedBy.url}:{})}}:{}),...(c.dateCreated?{dateCreated:c.dateCreated}:{}),...(c.verificationUrl?{url:c.verificationUrl}:{})}));
@@ -35,7 +41,8 @@ export function authorView(practice,lang){
 export function bioView(bio,lang){
  const c=bio[lang],href=slug=>`/${lang}/procedures/${slug}/`,paras=list=>(list||[]).map(p=>`<p>${esc(p)}</p>`).join('');
  const extras=s=>(s.links?`<ul class="cluster-links">${s.links.map(([slug,label])=>`<li><a href="${href(slug)}">${esc(label)}</a></li>`).join('')}</ul>`:'')+(s.page?`<p><a href="/${lang}/${s.page[0]}">${esc(s.page[1])} ↗</a></p>`:'');
- return `<section class="section wrap no-top"><article class="article-body" data-doctor-bio><p class="eyebrow">${esc(c.eyebrow)}</p>${c.sections.map(s=>`<h2>${esc(s.h2)}</h2>${paras(s.p)}${s.quote?`<blockquote><p>${esc(s.quote)}</p></blockquote>`:''}${paras(s.after)}${extras(s)}${(s.sub||[]).map(x=>`<h3>${esc(x.h3)}</h3>${paras(x.p)}${extras(x)}`).join('')}`).join('')}</article></section>`;
+ const partner=s=>s.partner?`<p>${esc(s.partner.before)}<a href="${esc(s.partner.href)}" target="_blank" rel="noopener">${esc(s.partner.label)}</a>${esc(s.partner.after)}</p>`:'';
+ return `<section class="section wrap no-top"><article class="article-body" data-doctor-bio><p class="eyebrow">${esc(c.eyebrow)}</p>${c.sections.map(s=>`<h2>${esc(s.h2)}</h2>${paras(s.p)}${s.quote?`<blockquote><p>${esc(s.quote)}</p></blockquote>`:''}${paras(s.after)}${extras(s)}${(s.sub||[]).map(x=>`<h3>${esc(x.h3)}</h3>${paras(x.p)}${extras(x)}`).join('')}${partner(s)}`).join('')}</article></section>`;
 }
 // ProfilePage + Person for the doctor page; the Person points to the Physician (practice) node.
 export function profileNode(practice,origin,lang,route){

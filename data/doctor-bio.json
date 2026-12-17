@@ -35,9 +35,14 @@
       ]},
       {"h2": "A patient-centered philosophy", "p": [
         "After more than 15 years in practice and thousands of procedures, his philosophy still starts from a simple idea:"
-      ], "quote": "The best plastic surgery does not turn you into someone else. It helps you become a more harmonious version of yourself.", "after": [
+      ],       "quote": "The best plastic surgery does not turn you into someone else. It helps you become a more harmonious version of yourself.", "after": [
         "Every operation is a balance of scientific knowledge, experience, technical precision and aesthetic sensitivity. The goal is not simply to create change, but for you to recognize yourself after surgery, with a result that feels natural, proportionate and your own."
-      ]}
+      ], "partner": {
+        "before": "Dr. Fulvio Correa continues to lead his own practice in Cartagena. He is also a founding partner of ",
+        "label": "Armonía Plastic Surgery",
+        "href": "https://armoniaplasticsurgery.com",
+        "after": ", together with Dr. Christian Montes, a project that complements his practice."
+      }}
     ]
   },
   "es": {
@@ -73,9 +78,14 @@
       ]},
       {"h2": "Una filosofía centrada en el paciente", "p": [
         "Después de más de 15 años de práctica y miles de procedimientos realizados, su filosofía sigue partiendo de una idea sencilla:"
-      ], "quote": "La mejor cirugía plástica no es aquella que transforma a una persona en alguien diferente, sino aquella que logra una versión más armónica de sí misma.", "after": [
+      ],       "quote": "La mejor cirugía plástica no es aquella que transforma a una persona en alguien diferente, sino aquella que logra una versión más armónica de sí misma.", "after": [
         "Cada cirugía representa un equilibrio entre conocimiento científico, experiencia, precisión técnica y sensibilidad estética. El objetivo final no es simplemente producir un cambio: es que puedas reconocerte después de tu cirugía, preservando tu identidad y alcanzando un resultado que se sienta natural, proporcionado y propio."
-      ]}
+      ], "partner": {
+        "before": "El Dr. Fulvio Correa continúa al frente de su práctica en Cartagena. Además, es socio fundador de ",
+        "label": "Armonía Plastic Surgery",
+        "href": "https://armoniaplasticsurgery.com/es/",
+        "after": " junto al Dr. Christian Montes, un proyecto que complementa su práctica."
+      }}
     ]
   }
 }
