@@ -9,8 +9,13 @@ const practice=JSON.parse(fs.readFileSync('data/practice.json'));
 const origin=JSON.parse(fs.readFileSync('config.json')).origin;
 const doctor=physicianNode(practice,origin);
 assert.deepEqual(doctor.sameAs,practice.sameAs);
-assert.equal(physicianNode({...practice,societies:[],affiliations:[]},origin).memberOf,undefined);
+assert.equal(physicianNode({...practice,societies:[],affiliations:[],partnership:null},origin).memberOf,undefined);
 assert.ok(physicianNode(practice,origin).memberOf.some(m=>m.alternateName==='FILACP'));
+const armonia=doctor.memberOf.find(m=>m.name==='Armonía Plastic Surgery');
+assert.equal(armonia['@type'],'MedicalOrganization');
+assert.equal(armonia.url,'https://armoniaplasticsurgery.com');
+assert.equal(armonia.address,undefined);
+assert.doesNotMatch(JSON.stringify(armonia),/address|Capri|Clínica/i);
 for(const [i,s] of practice.societies.entries()){
  const m=doctor.memberOf[i];assert.equal(m.roleName,s.role);assert.equal(m.memberOf.name,s.name);assert.equal(m.memberOf.sameAs,s.source);
  const noRole=physicianNode({...practice,societies:[{...s,role:''}]},origin);assert.equal(noRole.memberOf[0]['@type'],'MedicalOrganization');
@@ -39,6 +44,23 @@ for(const page of JSON.parse(fs.readFileSync('pages.json'))){const h=fs.readFile
   const {liveChatUserInactiveMsg,...now}=t;assert.doesNotMatch(JSON.stringify(now),/contactar|will contact|en breve|shortly|get back to you|Danos un momento|Give us a moment|later|más tarde/i,page.route+' callback tone');}
  if(page.route===`/${page.lang}/`||page.route===localizePath(`/${page.lang}/about/`)||page.route===localizePath(`/${page.lang}/international-patients/`)||page.procedure&&!page.ads||/\/blog\/[^/]+\/$/.test(page.route)){
   const main=h.split('<main id="main">')[1].split('</main>')[0];for(const s of practice.societies)assert.ok(main.includes('href="'+s.source+'"'),page.route+' missing visible membership');
+ }
+ const es=page.lang==='es',href=es?'https://armoniaplasticsurgery.com/es/':'https://armoniaplasticsurgery.com',label=es?'Socio fundador de Armonía Plastic Surgery':'Founding partner of Armonía Plastic Surgery';
+ assert.ok(h.includes(`<a href="${href}" target="_blank" rel="noopener">${label}</a>`),page.route+' footer partnership');
+ assert.equal(h.includes('https://armoniaplasticsurgery.com/es/'),es,page.route+' partnership language');
+ const schemas=[...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>JSON.parse(m[1]));
+ const physician=schemas.find(x=>x['@id']===origin+'/#physician');
+ const node=(physician.memberOf||[]).find(m=>m.name==='Armonía Plastic Surgery');
+ assert.equal(node['@type'],'MedicalOrganization',page.route);assert.equal(node.url,'https://armoniaplasticsurgery.com',page.route);assert.equal(node.address,undefined,page.route);
+ if(page.route===localizePath(`/${page.lang}/about/`)){
+  const bio=h.split('data-doctor-bio')[1].split('</article>')[0];
+  const sentence=es?'El Dr. Fulvio Correa continúa al frente de su práctica en Cartagena. Además, es socio fundador de Armonía Plastic Surgery junto al Dr. Christian Montes, un proyecto que complementa su práctica.':'Dr. Fulvio Correa continues to lead his own practice in Cartagena. He is also a founding partner of Armonía Plastic Surgery, together with Dr. Christian Montes, a project that complements his practice.';
+  assert.ok(bio.includes(sentence.replace('Armonía Plastic Surgery',`<a href="${href}" target="_blank" rel="noopener">Armonía Plastic Surgery</a>`)),page.route+' bio partnership');
+  assert.ok(bio.indexOf('Armonía Plastic Surgery')>bio.indexOf(es?'La mejor cirugía plástica':'The best plastic surgery'),page.route+' bio placement');
+  assert.doesNotMatch(sentence,/[-–—]|certificado|board-certified|asistente virtual/i);
+  const person=schemas.find(x=>x['@type']==='ProfilePage')?.mainEntity;
+  const personNode=(person?.memberOf||[]).find(m=>m.name==='Armonía Plastic Surgery');
+  assert.deepEqual(personNode,node,page.route+' person affiliation');
  }
 }
 // Patient-visible copy just says "Sofía": no built HTML page (text, attributes, schema) calls her a virtual assistant.
