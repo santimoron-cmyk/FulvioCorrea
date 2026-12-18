@@ -10,7 +10,7 @@ tags: ["lipo-360-colombia", "lipo-360-precio", "liposuccion-precio", "lipo-hd-pr
 cover: "/assets/blog-lipo-360-colombia-cost.webp"
 coverAlt: "Mujer con camisa de lino sentada a una mesa de madera en un patio colonial sombreado de Cartagena, escribiendo en una libreta junto a un portátil y un vaso de agua"
 date: "2026-10-23"
-updated: "2026-11-13"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "lipo-360-colombia-cost"
 sources: ["https://fulviocorrea.com/es/agendar-valoracion/","https://www.mayoclinic.org/es/tests-procedures/liposuction/about/pac-20384586","https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://medlineplus.gov/spanish/ency/article/002985.htm","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/es-es/articles/13090597036315-Existen-restricciones-de-viaje-para-pasajeros-con-condiciones-m%C3%A9dicas-especiales","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"]
@@ -39,25 +39,11 @@ El mismo nombre cubre cirugías distintas. Mayo Clinic explica que el riesgo de 
 
 La respuesta honesta a "¿cuánto cuesta una lipo 360 en Colombia?" es una cotización escrita después de la valoración.
 
-## Qué incluye la cotización
-
-Una cuenta quirúrgica se arma con servicios distintos. Una cotización útil nombra cada uno para que compares lo mismo con lo mismo. Si falta un renglón, asume que no está incluido hasta que alguien lo confirme por escrito.
-
-| Concepto | Qué debe decir ese renglón |
-|---|---|
-| Cirujano | Las zonas acordadas en la valoración, y si el plan es lipoescultura HD o reducción de volumen |
-| Anestesia | Mayo Clinic explica que algunas liposucciones se hacen con anestesia local o regional más sedación y otras con anestesia general. Quién es el anestesiólogo y si su honorario está en la cotización |
-| Clínica u hospital | El quirófano y, si el plan lo necesita, una noche de observación. Mayo Clinic señala que, cuando se retira mucha grasa o se hacen otros procedimientos a la vez, la cirugía puede hacerse en un hospital |
-| Exámenes de laboratorio | Qué estudios se piden y si están en la cotización |
-| Prendas | Si la primera faja está incluida y si vas a necesitar otra talla cuando baje la inflamación |
-| Medicamentos | Qué se entrega para los primeros días |
-| Controles | Cuántos controles hay en Cartagena y cómo es el seguimiento cuando vuelves a casa |
-| Cuidados postoperatorios | Masaje o drenaje linfático solo si se indican, y si están en la cotización o se organizan aparte |
-| Moneda | USD o COP, y la fecha de la tasa de cambio si la cotización está en pesos |
+{{quote-breakdown}}
 
 Los tiquetes, el alojamiento, las comidas, un acompañante y los días sin trabajar quedan fuera de la cotización quirúrgica. Algunas pacientes organizan una [casa de recuperación en Cartagena](/es/casa-de-recuperacion-cartagena/) con enfermería 24/7, traslados e insumos. Ese plan se arma en la valoración y no tiene precio de paquete.
 
-## Cómo comparar cotizaciones y señales de alerta
+## Cómo comparar cotizaciones
 
 Un número más bajo solo sirve para comparar si describe la misma cirugía.
 
