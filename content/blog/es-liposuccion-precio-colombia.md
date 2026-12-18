@@ -10,7 +10,7 @@ tags: ["liposuccion-colombia", "liposuccion-precio", "lipoescultura-precio", "li
 cover: "/assets/blog-liposuction-colombia-cost.webp"
 coverAlt: "Mujer con una camisa holgada de lino verde salvia caminando por una calle colonial sombreada de Cartagena, con un bolso de paja al hombro y una carpeta cerrada contra el pecho"
 date: "2026-10-30"
-updated: "2026-12-16"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "liposuction-colombia-cost"
 sources: ["https://fulviocorrea.com/es/agendar-valoracion/","https://www.mayoclinic.org/es/tests-procedures/liposuction/about/pac-20384586","https://medlineplus.gov/spanish/ency/article/002985.htm","https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/es-es/articles/13090597036315-Existen-restricciones-de-viaje-para-pasajeros-con-condiciones-m%C3%A9dicas-especiales","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html","https://cirugiaplastica.org.co/buscar-cirujano/","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx"]
@@ -86,6 +86,8 @@ El precio de la cirugía es una parte. La otra es cuánto tiempo te quedas, y pa
 
 Mayo Clinic también explica que la mayoría de las personas usa prendas de compresión durante unas semanas, que puede tomar unos días volver al trabajo y unas semanas retomar el ejercicio. El alojamiento de esas noches, la comida, el transporte y el acompañante van en la misma hoja que la cotización. El paso a paso está en [recuperación de la liposucción, semana a semana](/es/blog/recuperacion-liposuccion/), los detalles del vuelo en [viajar en avión después de una cirugía plástica](/es/blog/viajar-en-avion-despues-de-cirugia-plastica/) y las opciones para quedarte en [casa de recuperación en Cartagena](/es/casa-de-recuperacion-cartagena/).
 
+{{quote-breakdown}}
+
 ## Cómo pedir una cotización que puedas comparar
 
 1. Envía fotos de frente, de lado y de espalda, y di qué zonas te molestan; así empieza el programa de [pacientes internacionales](/es/pacientes-internacionales/).
@@ -93,18 +95,6 @@ Mayo Clinic también explica que la mayoría de las personas usa prendas de comp
 3. Pregunta qué hay dentro de la cifra: cirujano, anestesia, institución, exámenes, faja y controles.
 4. Pide la moneda y, si es en pesos, la fecha de la TRM.
 5. Verifica quién opera: el [ReTHUS](https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx) y, si te mencionan la membresía, el [buscador de cirujanos de la SCCP](https://cirugiaplastica.org.co/buscar-cirujano/).
-
-Pide a cualquier cirujano que detalle estos renglones en una cotización escrita de lipoescultura. Si uno no está escrito, no lo des por incluido.
-
-1. Honorarios del cirujano.
-2. Anestesiólogo.
-3. Quirófano e institución.
-4. Hospitalización de una noche, si el plan la incluye.
-5. Faja de compresión.
-6. Medicación.
-7. Controles después de la cirugía.
-8. Drenaje linfático o masajes, si el plan los incluye.
-9. Lo que suma el viaje y no forma parte de la cirugía: vuelos, alojamiento y acompañante.
 
 Qué llevar y qué preguntar en la valoración está en [planear la liposucción en Cartagena](/es/blog/liposuccion-colombia/), y la lista completa para comparar cirujanos en [cómo elegir al mejor cirujano plástico en Colombia](/es/mejor-cirujano-plastico-colombia/).
 

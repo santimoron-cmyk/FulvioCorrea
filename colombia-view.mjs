@@ -1,4 +1,5 @@
 import {esc} from './editorial.mjs';
+import {quoteBreakdown} from './quote-breakdown.mjs';
 import {membershipView} from './practice-view.mjs';
 import {localizePath} from './routes.mjs';
 
@@ -411,7 +412,7 @@ ${shortAnswer}
 <section class="section wrap" data-surface="plum" id="five-checks"><h2>${esc(c.checksTitle)}</h2>${prose([c.checksIntro])}${numbered(c.checks)}${prose([c.checksNote])}</section>
 <section class="section wrap" data-surface="charcoal" id="best-surgeon"><h2>${esc(c.bestTitle)}</h2>${prose(c.best)}</section>
 <section class="section wrap" data-surface="black" id="why-colombia"><h2>${esc(c.whyTitle)}</h2>${prose(c.why)}<figure>${picture(officeBase, c.officeAlt, 1400, 788)}</figure></section>
-<section class="section wrap" data-surface="plum" id="cost"><h2>${esc(c.costTitle)}</h2><div class="article-body"><p>${rich(c.costIntro)}</p></div>${bullets(c.costItems)}<h3>${esc(c.quoteTitle)}</h3>${prose(c.quote)}</section>
+<section class="section wrap" data-surface="plum" id="cost"><h2>${esc(c.costTitle)}</h2><div class="article-body"><p>${rich(c.costIntro)}</p></div>${bullets(c.costItems)}<h3>${esc(c.quoteTitle)}</h3>${prose(c.quote)}${quoteBreakdown(lang, {level: 3})}</section>
 <section class="section wrap" data-surface="charcoal" id="safety"><h2>${esc(c.chooseTitle)}</h2><div class="article-body"><p>${rich(c.chooseIntro)}</p></div><h3>${esc(c.credTitle)}</h3>${bullets(c.creds)}<h3>${esc(c.clinicTitle)}</h3>${prose([c.clinic])}<h3>${esc(c.flagTitle)}</h3>${bullets(c.flags)}${prose([c.flagNote])}</section>
 <section class="section wrap" data-surface="black" id="cities"><h2>${esc(c.citiesTitle)}</h2>${prose(c.cities)}</section>
 <section class="section wrap" data-surface="plum" id="itinerary"><h2>${esc(c.tripTitle)}</h2>${prose([c.tripIntro])}${days}<p><a class="textlink" href="${href('international-patients/')}">${esc(c.links.intl)}<span aria-hidden="true">↗</span></a></p><p><a class="textlink" href="${href('book-consultation/')}">${esc(c.links.cost)}<span aria-hidden="true">↗</span></a></p><p><a class="textlink" href="${href('recovery-house-cartagena/')}">${esc(c.links.recovery)}<span aria-hidden="true">↗</span></a></p></section>

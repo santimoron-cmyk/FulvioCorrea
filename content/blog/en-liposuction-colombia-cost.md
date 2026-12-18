@@ -10,7 +10,7 @@ tags: ["liposuction-colombia", "liposuction-cost", "lipo-colombia-cost", "hd-lip
 cover: "/assets/blog-liposuction-colombia-cost.webp"
 coverAlt: "Woman in a loose sage-green linen shirt walking along a shaded colonial street in Cartagena with a straw tote on her shoulder and a closed folder held against her chest"
 date: "2026-10-30"
-updated: "2026-12-16"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "liposuccion-precio-colombia"
 sources: ["https://fulviocorrea.com/book-consultation/","https://www.mayoclinic.org/tests-procedures/liposuction/about/pac-20384586","https://www.plasticsurgery.org/cosmetic-procedures/liposuction","https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/en-us/articles/13090597036315-Are-there-any-travel-restrictions-for-passengers-with-special-medical-conditions","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html","https://cirugiaplastica.org.co/buscar-cirujano/","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx"]
@@ -66,21 +66,7 @@ Some quotes change because the plan changes once the surgeon examines you. Accor
 - **It does not remove cellulite or stretch marks.** A quote that promises either should be questioned.
 - **The risk rises with larger areas and combined procedures.** Mayo Clinic notes that complications are more likely when the surgeon works on larger body surfaces or does several procedures in the same operation.
 
-## What the quote includes
-
-If a line is not written in the quote, treat it as not included until someone confirms it in writing.
-
-| Item | What the line should say |
-|---|---|
-| Surgeon | Which areas, and whether the plan is liposuction or HD liposculpture |
-| Anesthesia | Who provides it, which type is planned, and whether that fee is in the quote |
-| Clinic or hospital | Where the surgery is done, and whether an overnight stay is included if the plan needs one |
-| Lab tests | Which studies, and whether they are in the quote |
-| Garments | Whether the first compression garment is included |
-| Medication | What is provided for the first days |
-| Follow-up visits | How many visits happen in Cartagena, and how follow-up works after you fly home |
-| Post-op care | Drainage or massage only if prescribed, and whether it is in the quote |
-| Currency | USD or COP, and the exchange-rate date if the quote is in pesos |
+{{quote-breakdown}}
 
 The nights in Cartagena belong in the same budget. The American Society of Plastic Surgeons (ASPS) suggests waiting 5 to 7 days before flying after body procedures such as liposuction. Avianca lists 14 days after liposuction and 15 if two or more body procedures are combined, and asks for a medical document issued no more than 10 days before the flight. Mayo Clinic notes that most people wear compression garments for a few weeks. Lodging, meals, local transport and a companion go on the same list as the quote. The week-by-week plan is in [liposuction recovery](/blog/liposuction-recovery/), and where to stay is in [recovery house in Cartagena](/recovery-house-cartagena/). The recovery house has no package price.
 

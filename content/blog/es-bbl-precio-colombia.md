@@ -10,7 +10,7 @@ tags: ["bbl-colombia", "bbl-precio", "lipotransferencia-glutea", "contorno-corpo
 cover: "/assets/blog-bbl-colombia-cost.webp"
 coverAlt: "Mujer con un vestido holgado de lino de manga larga de pie junto a la puerta abierta de un balcón de madera en Cartagena, con una carpeta cerrada en la mano, mirando el mar y los edificios de Bocagrande"
 date: "2026-10-26"
-updated: "2026-11-13"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "bbl-colombia-cost"
 sources: ["https://fulviocorrea.com/es/agendar-valoracion/","https://web.archive.org/web/20260101054337/https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf","https://www.plasticsurgery.org/for-medical-professionals/publications/psn-extra/news/gluteal-fat-grafting-a-joint-safety-statement","https://www.plasticsurgery.org/cosmetic-procedures/buttock-enhancement/procedure","https://www.plasticsurgery.org/cosmetic-procedures/buttock-enhancement/recovery","https://www.isaps.org/media/3eukkm04/230214-endorsed-patient-safety-gluteal-fat-grafting.pdf","https://ayuda.avianca.com/hc/es-es/articles/13090597036315-Existen-restricciones-de-viaje-para-pasajeros-con-condiciones-m%C3%A9dicas-especiales","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx","https://prestadores.minsalud.gov.co/habilitacion/ayudas/Manual_HABILITACION_prestadores_novedades.pdf","https://cirugiaplastica.org.co/procedimientos/aumento-de-gluteos/"]
@@ -37,25 +37,11 @@ La Sociedad Americana de Cirujanos Plásticos (ASPS) describe el BBL como grasa 
 
 Los miembros de la ASPS reportaron **29.466** aumentos de glúteos con injerto de grasa en 2024. La ASPS publica un honorario de cirujano y habla de la anestesia y del quirófano por separado. El honorario del cirujano no es una cuenta total. Esta página no reproduce esas cifras de Estados Unidos y no afirma un porcentaje de ahorro. Lo que se compara es una cotización escrita con otra cotización escrita.
 
-## Qué incluye la cotización
-
-Una cotización útil de BBL nombra cada servicio. Si un renglón no está escrito, asume que no está incluido hasta que alguien lo confirme por escrito.
-
-| Concepto | Qué debe decir ese renglón |
-|---|---|
-| Cirujano | Qué zonas donantes, y si el injerto es solo en glúteos o también en caderas |
-| Anestesia | La ASPS indica que el BBL se hace con sedación intravenosa o anestesia general. Quién es el anestesiólogo y si su honorario está en la cotización |
-| Clínica u hospital | Dónde se opera, si el lugar está habilitado para cirugía y si se incluye una noche cuando el plan la necesita |
-| Exámenes de laboratorio | Qué estudios se piden y si están en la cotización |
-| Prendas | Si se incluye la primera faja y si vas a necesitar un cojín para BBL |
-| Medicamentos | Qué se entrega para los primeros días |
-| Controles | Cuántos controles hay en Cartagena y cómo es el seguimiento cuando vuelves a casa |
-| Cuidados postoperatorios | Drenaje linfático o masaje solo si el cirujano los indica, y si ese cuidado está en la cotización o se organiza aparte |
-| Moneda | USD o COP, y la fecha de la tasa de cambio si la cotización está en pesos |
+{{quote-breakdown}}
 
 Los tiquetes, el alojamiento, las comidas, un acompañante y los días sin trabajar quedan fuera de la cotización quirúrgica. Algunas pacientes organizan una [casa de recuperación en Cartagena](/es/casa-de-recuperacion-cartagena/) con enfermería, traslados e insumos. Ese plan se define en la valoración y no tiene precio de paquete.
 
-## Cómo comparar cotizaciones y señales de alerta
+## Cómo comparar cotizaciones
 
 En su [declaración conjunta de 2022](https://www.plasticsurgery.org/for-medical-professionals/publications/psn-extra/news/gluteal-fat-grafting-a-joint-safety-statement), la ASPS, The Aesthetic Society y sus fundaciones respaldan inyectar la grasa **solo en el espacio subcutáneo, por encima del músculo glúteo**, usar **ecografía en tiempo real** para seguir la cánula, operar solo en instituciones habilitadas, no delegar pasos críticos en personal sin entrenamiento y que el cirujano esté disponible si hay una complicación, vivas en Cartagena o hayas viajado. ISAPS respaldó [orientaciones de seguridad en lipotransferencia glútea](https://www.isaps.org/media/3eukkm04/230214-endorsed-patient-safety-gluteal-fat-grafting.pdf) en la misma línea.
 

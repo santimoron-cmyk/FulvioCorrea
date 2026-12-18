@@ -10,7 +10,7 @@ tags: ["rinoplastia-colombia", "precio-rinoplastia", "cirugia-de-nariz", "septor
 cover: "/assets/blog-rhinoplasty-colombia-cost.webp"
 coverAlt: "Mujer con una camisa holgada de lino color crema sentada en el banco de una ventana colonial en Cartagena, leyendo una carta impresa, con un sombrero de paja y una carpeta cerrada a su lado"
 date: "2026-10-28"
-updated: "2026-11-13"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "rhinoplasty-colombia-cost"
 sources: ["https://fulviocorrea.com/es/agendar-valoracion/","https://web.archive.org/web/20260101054337/https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf","https://www.mayoclinic.org/tests-procedures/rhinoplasty/about/pac-20384532","https://medlineplus.gov/spanish/ency/article/002983.htm","https://www.plasticsurgery.org/cosmetic-procedures/rhinoplasty/recovery","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/es-es/articles/13090597036315-Existen-restricciones-de-viaje-para-pasajeros-con-condiciones-m%C3%A9dicas-especiales","https://cirugiaplastica.org.co/procedimientos/rinoplastia/","https://cirugiaplastica.org.co/buscar-cirujano/","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"]
@@ -41,25 +41,11 @@ El nombre de un equipo no alcanza, por sí solo, para esa lista. Si una cotizaci
 
 La Sociedad Americana de Cirujanos Plásticos (ASPS) publica honorarios de cirujano que reportan sus miembros y habla de la anestesia y del quirófano por separado. El honorario del cirujano no es una cuenta total. Esta página no reproduce esas cifras de Estados Unidos y no afirma un porcentaje de ahorro. Compara una cotización completa de tu país con una cotización completa de aquí, y después suma el viaje.
 
-## Qué incluye la cotización
-
-Una cotización útil de rinoplastia nombra cada servicio. Si un renglón no está escrito, asume que no está incluido hasta que alguien lo confirme por escrito.
-
-| Concepto | Qué debe decir ese renglón |
-|---|---|
-| Procedimiento | Estético, de tabique o ambos. Primaria o revisión. Abordaje abierto o cerrado |
-| Cirujano | Si el honorario aparece solo o dentro de un total |
-| Anestesia | Mayo Clinic explica que se usa anestesia local con sedación o anestesia general, según la complejidad. Cuál se planea, quién la administra y si está en la cotización |
-| Clínica u hospital | Dónde se hace la cirugía y si el lugar está habilitado para procedimientos quirúrgicos |
-| Exámenes de laboratorio | Qué estudios se piden y si están en la cotización |
-| Férula y medicamentos | Mayo Clinic describe una férula externa durante cerca de una semana. Si el control en que se retira está incluido, y qué medicamentos se entregan |
-| Controles | Cuántos controles hay en Cartagena antes de volar y cómo son las revisiones cuando vuelves a casa |
-| Cuidados después | Qué pasa si más adelante se habla de un retoque pequeño, y cómo funciona el seguimiento desde otro país |
-| Moneda | USD o COP, y la fecha de la tasa de cambio si la cotización está en pesos |
+{{quote-breakdown}}
 
 Los tiquetes, el alojamiento, las comidas y los días sin trabajar quedan fuera de la cotización quirúrgica. Un costo que ninguna cotización lista es el tiempo en casa: la ASPS explica que el contorno de la nariz puede tardar hasta un año en afinarse, así que el resultado se juzga mucho después del vuelo de regreso.
 
-## Cómo comparar cotizaciones y señales de alerta
+## Cómo comparar cotizaciones
 
 Un número mucho menor para lo que parece la misma nariz casi siempre significa que el plan no es el mismo. Antes de comparar:
 

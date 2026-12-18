@@ -10,7 +10,7 @@ tags: ["rhinoplasty-colombia", "rhinoplasty-cost", "nose-job-colombia", "septorh
 cover: "/assets/blog-rhinoplasty-colombia-cost.webp"
 coverAlt: "Woman in a loose cream linen shirt sitting in the deep window seat of a colonial house in Cartagena, reading a printed letter, with a straw hat and a closed folder beside her"
 date: "2026-10-28"
-updated: "2026-11-13"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "rinoplastia-precio-colombia"
 sources: ["https://fulviocorrea.com/book-consultation/","https://web.archive.org/web/20260101054337/https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf","https://www.mayoclinic.org/tests-procedures/rhinoplasty/about/pac-20384532","https://www.plasticsurgery.org/cosmetic-procedures/rhinoplasty/recovery","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/en-us/articles/13090597036315-Are-there-any-travel-restrictions-for-passengers-with-special-medical-conditions","https://cirugiaplastica.org.co/procedimientos/rinoplastia/","https://cirugiaplastica.org.co/buscar-cirujano/","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"]
@@ -41,25 +41,11 @@ A device name does not belong on that list by itself. If a quote mentions a spec
 
 The American Society of Plastic Surgeons (ASPS) publishes surgeon fees reported by its members and discusses anesthesia and operating-room fees separately. A surgeon's fee is not a total bill. This page does not reprint those U.S. figures and does not claim a percentage saving. Compare a full written quote from home with a full written quote here, then add the trip.
 
-## What the quote includes
-
-A useful rhinoplasty quote names each service. If a line is not written down, treat it as not included until someone confirms it in writing.
-
-| Item | What the line should say |
-|---|---|
-| Procedure | Cosmetic, septum, or both. Primary or revision. Open or closed approach |
-| Surgeon | Whether the surgeon's fee is stated on its own or inside a total |
-| Anesthesia | Mayo Clinic notes local anesthesia with sedation or general anesthesia, depending on complexity. Which type is planned, who provides it, and whether that fee is in the quote |
-| Clinic or hospital | Where the surgery is done, and whether the facility is authorized for surgery |
-| Lab tests | Which studies are required, and whether they are in the quote |
-| Splint and medication | Mayo Clinic describes an external splint for about one week. Whether the visit when it comes off is included, and what medication is provided |
-| Follow-up visits | How many visits happen in Cartagena before you fly, and how check-ins work after you are home |
-| Post-op care | What happens if a small revision is ever discussed later, and how follow-up from abroad is handled |
-| Currency | USD or COP, and the exchange-rate date if the quote is in pesos |
+{{quote-breakdown}}
 
 Flights, lodging, meals and time away from work sit outside the surgical quote. One cost that no quote lists is time at home: ASPS notes that the contour of the nose can take up to a year to refine, so the result is judged long after the flight back.
 
-## How to compare quotes and red flags
+## How to compare quotes
 
 A much lower number for what looks like the same nose usually means the plan is not the same. Before you compare:
 

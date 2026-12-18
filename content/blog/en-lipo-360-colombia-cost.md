@@ -10,7 +10,7 @@ tags: ["lipo-360-colombia", "lipo-360-cost", "liposuction-colombia", "liposuctio
 cover: "/assets/blog-lipo-360-colombia-cost.webp"
 coverAlt: "Woman in a loose linen shirt seated at a wooden table in a shaded colonial courtyard in Cartagena, writing in a notebook beside a laptop and a glass of water"
 date: "2026-10-23"
-updated: "2026-11-13"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "lipo-360-precio-colombia"
 sources: ["https://fulviocorrea.com/book-consultation/","https://www.mayoclinic.org/tests-procedures/liposuction/about/pac-20384586","https://www.plasticsurgery.org/cosmetic-procedures/liposuction","https://www.plasticsurgery.org/cosmetic-procedures/liposuction/safety","https://cirugiaplastica.org.co/procedimientos/lipoescultura/","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/en-us/articles/13090597036315-Are-there-any-travel-restrictions-for-passengers-with-special-medical-conditions","https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"]
@@ -39,25 +39,11 @@ The same name covers different operations. Mayo Clinic notes that the risk of co
 
 So the honest answer to "how much is lipo 360 in Colombia?" is a written quote after the consultation.
 
-## What the quote includes
-
-A surgical bill is made of separate services. A useful quote names each one so you can compare like with like. If a line is missing, treat it as not included until someone confirms it in writing.
-
-| Item | What the line should say |
-|---|---|
-| Surgeon | The areas agreed at the consultation, and whether the plan is HD liposculpture or volume reduction |
-| Anesthesia | Mayo Clinic explains that some liposuction uses local or regional anesthesia plus sedation and some uses general anesthesia. Who the anesthesiologist is, and whether that fee is in the quote |
-| Clinic or hospital | The operating room and, if the plan needs it, an overnight stay. Mayo Clinic notes that a large amount of fat, or other procedures at the same time, may move surgery to a hospital |
-| Lab tests | Which studies are required, and whether they are in the quote |
-| Garments | Whether the first compression garment is included, and whether you will need another size as swelling goes down |
-| Medication | What is provided for the first days |
-| Follow-up visits | How many visits happen in Cartagena, and how follow-up works after you fly home |
-| Post-op care | Massage or lymphatic drainage only if it is prescribed, and whether it is in the quote or arranged separately |
-| Currency | USD or COP, and the exchange-rate date if the quote is in pesos |
+{{quote-breakdown}}
 
 Flights, lodging, meals, a companion and time away from work sit outside the surgical quote. Some patients arrange an equipped [recovery house in Cartagena](/recovery-house-cartagena/) with 24/7 nursing, transfers and supplies. That plan is set at the valuation and has no package price.
 
-## How to compare quotes and red flags
+## How to compare quotes
 
 A lower number is only a better comparison if it describes the same operation.
 

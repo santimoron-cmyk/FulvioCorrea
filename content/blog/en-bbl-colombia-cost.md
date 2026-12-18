@@ -10,7 +10,7 @@ tags: ["bbl-colombia", "bbl-cost", "brazilian-butt-lift-colombia", "body-contour
 cover: "/assets/blog-bbl-colombia-cost.webp"
 coverAlt: "Woman in a loose long-sleeved linen dress standing at an open wooden balcony door in Cartagena, holding a closed folder and looking out at the sea and the Bocagrande skyline"
 date: "2026-10-26"
-updated: "2026-11-13"
+updated: "2026-12-18"
 author: "fulvio-correa"
 translationOf: "bbl-precio-colombia"
 sources: ["https://fulviocorrea.com/book-consultation/","https://web.archive.org/web/20260101054337/https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf","https://www.plasticsurgery.org/for-medical-professionals/publications/psn-extra/news/gluteal-fat-grafting-a-joint-safety-statement","https://www.plasticsurgery.org/cosmetic-procedures/buttock-enhancement/procedure","https://www.plasticsurgery.org/cosmetic-procedures/buttock-enhancement/recovery","https://www.isaps.org/media/3eukkm04/230214-endorsed-patient-safety-gluteal-fat-grafting.pdf","https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism","https://ayuda.avianca.com/hc/en-us/articles/13090597036315-Are-there-any-travel-restrictions-for-passengers-with-special-medical-conditions","https://www.minsalud.gov.co/salud/PO/paginas/registro-unico-nacional-del-talento-humano-en-salud-rethus.aspx","https://cirugiaplastica.org.co/procedimientos/aumento-de-gluteos/"]
@@ -37,25 +37,11 @@ The American Society of Plastic Surgeons (ASPS) describes a BBL as fat taken by 
 
 ASPS member surgeons reported **29,466** buttock augmentations with fat grafting in 2024. ASPS publishes a surgeon's fee and discusses anesthesia and the operating room separately. A surgeon's fee is not a total bill. This page does not reprint those U.S. figures and does not claim a percentage saving. Compare one full written quote with another.
 
-## What the quote includes
-
-A useful BBL quote names each service. If a line is not written down, treat it as not included until someone confirms it in writing.
-
-| Item | What the line should say |
-|---|---|
-| Surgeon | Which donor areas, and whether grafting is to the buttocks only or to the buttocks and hips |
-| Anesthesia | ASPS notes a BBL is done with intravenous sedation or general anesthesia. Who the anesthesiologist is, and whether that fee is in the quote |
-| Clinic or hospital | Where the surgery is done, whether the facility is authorized for surgery, and whether an overnight stay is included if the plan needs one |
-| Lab tests | Which studies are required, and whether they are in the quote |
-| Garments | Whether the first compression garment is included, and whether you will need a BBL cushion |
-| Medication | What is provided for the first days after surgery |
-| Follow-up visits | How many visits happen in Cartagena, and how follow-up works after you fly home |
-| Post-op care | Lymphatic drainage or massage only if the surgeon prescribes it, and whether that care is in the quote or arranged separately |
-| Currency | USD or COP, and the exchange-rate date if the quote is in pesos |
+{{quote-breakdown}}
 
 Flights, lodging, meals, a companion and time away from work sit outside the surgical quote. Some patients arrange an equipped [recovery house in Cartagena](/recovery-house-cartagena/) with nursing, transfers and supplies. That plan is set at the valuation and has no package price.
 
-## How to compare quotes and red flags
+## How to compare quotes
 
 In their 2022 [joint safety statement](https://www.plasticsurgery.org/for-medical-professionals/publications/psn-extra/news/gluteal-fat-grafting-a-joint-safety-statement), ASPS, The Aesthetic Society and their research foundations support injecting fat **only into the subcutaneous space, above the gluteal muscle**, using **real-time ultrasound** to follow the cannula, operating only in licensed facilities, not delegating critical steps to untrained staff, and keeping the surgeon available if a complication occurs, whether you live in Cartagena or you traveled. ISAPS has endorsed [patient-safety guidance on gluteal fat grafting](https://www.isaps.org/media/3eukkm04/230214-endorsed-patient-safety-gluteal-fat-grafting.pdf) along the same lines.
 
